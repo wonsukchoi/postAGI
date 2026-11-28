@@ -30,10 +30,19 @@ describe("toOccupationRow", () => {
     }
   });
 
-  it("leaves out the heavy fields", () => {
-    const row = toOccupationRow(occupations[0]) as Record<string, unknown>;
-    for (const key of ["evidence", "tasks", "aiTools", "sources", "metaDescription"]) {
-      assert.equal(key in row, false, `${key} must not reach the client`);
-    }
+  it("carries exactly the row fields, nothing else", () => {
+    const row = toOccupationRow(occupations[0]);
+    assert.deepEqual(Object.keys(row).sort(), [
+      "aiToolCount",
+      "draft",
+      "sector",
+      "slug",
+      "sourceCount",
+      "status",
+      "summary",
+      "tasksAutomatedPct",
+      "title",
+      "updatedAt",
+    ]);
   });
 });
