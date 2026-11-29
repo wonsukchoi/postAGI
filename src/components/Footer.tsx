@@ -13,13 +13,25 @@ export function Footer() {
         <Link href="/methodology" className={linkClass}>
           Methodology
         </Link>
-        <a href={REPO_URL} className={linkClass}>
+        <a
+          href={REPO_URL}
+          data-umami-event="click-github-footer"
+          className={linkClass}
+        >
           GitHub
         </a>
-        <a href={DATA_URL} className={linkClass}>
+        <a
+          href={DATA_URL}
+          data-umami-event="click-data-json"
+          className={linkClass}
+        >
           Data (JSON)
         </a>
-        <a href={`${REPO_URL}/blob/main/CONTRIBUTING.md`} className={linkClass}>
+        <a
+          href={`${REPO_URL}/blob/main/CONTRIBUTING.md`}
+          data-umami-event="click-contribute"
+          className={linkClass}
+        >
           Contribute
         </a>
         <a href={`${REPO_URL}/blob/main/LICENSE`} className={linkClass}>
