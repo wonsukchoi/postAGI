@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { DATA_URL, REPO_URL, SITE_NAME } from "@/lib/site";
 
-const linkClass = "text-neutral-600 hover:text-neutral-900";
+const linkClass = "py-2 text-neutral-600 hover:text-neutral-900";
 
 export function Footer() {
   return (
@@ -9,7 +9,7 @@ export function Footer() {
       <span>
         © 2026 {SITE_NAME}
       </span>
-      <span className="flex flex-wrap gap-x-6 gap-y-2">
+      <span className="flex flex-wrap gap-x-6">
         <Link href="/methodology" className={linkClass}>
           Methodology
         </Link>

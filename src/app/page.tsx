@@ -50,9 +50,9 @@ export default function Home() {
 
       <dl className="mt-8 grid grid-cols-3 gap-6">
         {stats.map((s) => (
-          <div key={s.label}>
-            <dd className="text-[40px] leading-tight">{s.value}</dd>
+          <div key={s.label} className="flex flex-col-reverse justify-end">
             <dt className="text-[15px] text-neutral-600">{s.label}</dt>
+            <dd className="text-[40px] leading-tight">{s.value}</dd>
           </div>
         ))}
       </dl>

@@ -2,7 +2,7 @@ import Link from "next/link";
 import { REPO_URL, SITE_NAME } from "@/lib/site";
 import { Logo } from "./Logo";
 
-const linkClass = "text-[17px] text-neutral-900 hover:text-neutral-500";
+const linkClass = "py-2.5 text-[17px] text-neutral-900 hover:text-neutral-500";
 
 export function Header() {
   return (
@@ -15,7 +15,7 @@ export function Header() {
         <Logo className="size-10 text-neutral-900" />
         {SITE_NAME}
       </Link>
-      <nav className="flex flex-wrap items-center gap-x-7 gap-y-2">
+      <nav className="flex flex-wrap items-center gap-x-7">
         <a
           href={REPO_URL}
           data-umami-event="click-github-header"
