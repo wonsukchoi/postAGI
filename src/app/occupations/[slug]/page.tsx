@@ -74,6 +74,9 @@ export default async function OccupationPage(
   const occ: Occupation | undefined = getOccupation(slug);
   if (!occ) notFound();
 
+  const related = (occ.related ?? [])
+    .map((r) => getOccupation(r))
+    .filter((r): r is Occupation => r !== undefined);
   const paragraphs = occ.evidence.split(/\n\s*\n/);
 
   return (
@@ -229,6 +232,19 @@ export default async function OccupationPage(
             </li>
           ))}
         </ul>
+        {related.length > 0 && (
+          <p className="text-sm text-neutral-600">
+            Related:{" "}
+            {related.map((r, i) => (
+              <span key={r.slug}>
+                {i > 0 && ", "}
+                <Link href={`/occupations/${r.slug}`} className="underline underline-offset-2 hover:text-neutral-900">
+                  {r.title}
+                </Link>
+              </span>
+            ))}
+          </p>
+        )}
         <a
           href={`${REPO_URL}/blob/main/content/occupations/${occ.slug}.json`}
           className="text-sm text-neutral-600 hover:text-neutral-900"
