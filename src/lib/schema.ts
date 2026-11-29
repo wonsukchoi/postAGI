@@ -99,6 +99,8 @@ export const OccupationSchema = z.object({
   evidence: z.string().min(1),
   /** Every occupation needs at least one source. */
   sources: z.array(SourceSchema).min(1),
+  /** Slugs of related occupations. Shown as links at the bottom of the page. Each must exist. */
+  related: z.array(slug).optional(),
 });
 
 export type Occupation = z.infer<typeof OccupationSchema>;
