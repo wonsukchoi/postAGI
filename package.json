@@ -13,7 +13,8 @@
     "typecheck": "next typegen && tsc --noEmit",
     "deploy": "bash scripts/deploy.sh",
     "verify:live": "tsx scripts/verify-live.ts",
-    "purge-cache": "tsx scripts/purge-cache.ts"
+    "purge-cache": "tsx scripts/purge-cache.ts",
+    "indexnow": "tsx scripts/indexnow-ping.ts"
   },
   "dependencies": {
     "next": "16.4.5",
