@@ -17,3 +17,6 @@ export const ANALYTICS = {
   src: "https://analytics.wonsukchoi.com/script.js",
   websiteId: "2f20c0d4-16c8-4017-afd0-8842d5764bec",
 };
+
+/** GA4 measurement ID, loaded beside Umami in production builds. */
+export const GA_MEASUREMENT_ID = "G-FQFWT28JHJ";
