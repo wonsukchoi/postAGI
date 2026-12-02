@@ -41,6 +41,7 @@ export default function Home() {
       <div>
         <Link
           href="/occupations"
+          data-umami-event="cta-browse-occupations"
           className="inline-block rounded-full bg-neutral-900 px-8 py-4 text-lg text-white hover:bg-neutral-700"
         >
           Browse occupations

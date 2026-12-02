@@ -16,7 +16,11 @@ export function Header() {
         {SITE_NAME}
       </Link>
       <nav className="flex flex-wrap items-center gap-x-7 gap-y-2">
-        <a href={REPO_URL} className={linkClass}>
+        <a
+          href={REPO_URL}
+          data-umami-event="click-github-header"
+          className={linkClass}
+        >
           GitHub
         </a>
         <Link href="/occupations" className={linkClass}>
