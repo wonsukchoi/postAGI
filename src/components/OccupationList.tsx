@@ -2,7 +2,8 @@
 
 import Link from "next/link";
 import { useMemo, useState } from "react";
-import { STATUSES, STATUS_LABEL, type Occupation, type Status } from "@/lib/schema";
+import { STATUSES, STATUS_LABEL, type Status } from "@/lib/schema";
+import type { OccupationRow } from "@/lib/occupation-row";
 import { StatusBadge } from "./StatusBadge";
 
 type Sort = "replaced" | "updated" | "name";
@@ -42,7 +43,7 @@ function Chevron({ className }: { className: string }) {
   );
 }
 
-export function OccupationList({ occupations }: { occupations: Occupation[] }) {
+export function OccupationList({ occupations }: { occupations: OccupationRow[] }) {
   const [query, setQuery] = useState("");
   const [status, setStatus] = useState<Status | "any">("any");
   const [sector, setSector] = useState("any");
@@ -191,8 +192,8 @@ export function OccupationList({ occupations }: { occupations: Occupation[] }) {
                       ? "tasks automated: unknown"
                       : `${o.tasksAutomatedPct}% of tasks`}
                   </span>
-                  <span>{plural(o.aiTools.length, "AI tool")}</span>
-                  <span>{plural(o.sources.length, "source")}</span>
+                  <span>{plural(o.aiToolCount, "AI tool")}</span>
+                  <span>{plural(o.sourceCount, "source")}</span>
                   <span className="rounded bg-neutral-100 px-2 py-0.5">{o.sector}</span>
                   {o.draft && (
                     <span className="rounded border border-neutral-400 px-2 py-0.5">Draft</span>
