@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { getOccupations } from "@/lib/occupations";
 import { JsonLd } from "@/components/JsonLd";
 import { OccupationList } from "@/components/OccupationList";
+import { toOccupationRow } from "@/lib/occupation-row";
 import { breadcrumbJsonLd, occupationListJsonLd } from "@/lib/jsonld";
 import { pageMetadata } from "@/lib/seo";
 
@@ -14,6 +15,7 @@ export const metadata: Metadata = pageMetadata({
 });
 
 export default function OccupationsPage() {
+  const occupations = getOccupations();
   return (
     <main className="mx-auto w-full max-w-[700px] px-6 pt-6 pb-16">
       <JsonLd
@@ -22,9 +24,9 @@ export default function OccupationsPage() {
           { name: "Occupations", path: "/occupations" },
         ])}
       />
-      <JsonLd data={occupationListJsonLd(getOccupations())} />
+      <JsonLd data={occupationListJsonLd(occupations)} />
       <h1 className="sr-only">Occupations: what has AI already replaced?</h1>
-      <OccupationList occupations={getOccupations()} />
+      <OccupationList occupations={occupations.map(toOccupationRow)} />
     </main>
   );
 }

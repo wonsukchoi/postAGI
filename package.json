@@ -13,7 +13,8 @@
     "typecheck": "next typegen && tsc --noEmit",
     "deploy": "bash scripts/deploy.sh",
     "verify:live": "tsx scripts/verify-live.ts",
-    "purge-cache": "tsx scripts/purge-cache.ts"
+    "purge-cache": "tsx scripts/purge-cache.ts",
+    "indexnow": "tsx scripts/indexnow-ping.ts"
   },
   "dependencies": {
     "@sentry/nextjs": "^11.20.0",
@@ -35,7 +36,7 @@
   },
   "overrides": {
     "@typescript-eslint/typescript-estree": {
-      "minimatch": "11.0.1"
+      "minimatch": "11.0.10"
     }
   }
 }
