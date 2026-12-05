@@ -1,6 +1,6 @@
 import fs from "node:fs";
 import path from "node:path";
-import { OccupationSchema, type Occupation } from "./schema";
+import { OccupationSchema, STATUSES, type Occupation, type Status } from "./schema";
 
 const DIR = path.join(process.cwd(), "content", "occupations");
 
@@ -67,4 +67,31 @@ export function getOccupations(): Occupation[] {
 
 export function getOccupation(slug: string): Occupation | undefined {
   return getOccupations().find((o) => o.slug === slug);
+}
+
+/**
+ * Other occupation pages to link from one occupation page, so the pages link to each other and
+ * not only through the /occupations hub (Search Console 2026-11-20: 24 of 36 sitemap URLs were
+ * "unknown" or "discovered, not indexed" two weeks after launch; the occupation pages had no
+ * links between them). The page's own `related` slugs come first, in file order; the rest is filled
+ * with the same sector, then the same status, then any; ties by slug, so the list never changes
+ * unless the data does. Drafts are never offered.
+ */
+export function getRelatedOccupations(slug: string, limit = 4): Occupation[] {
+  const all = getOccupations().filter((o) => !o.draft);
+  const self = all.find((o) => o.slug === slug);
+  const rank = (o: Occupation) => (self && o.sector === self.sector ? 0 : self && o.status === self.status ? 1 : 2);
+  const picked = (self?.related ?? []).flatMap((r) => all.filter((o) => o.slug === r));
+  const rest = all
+    .filter((o) => o.slug !== slug && !picked.includes(o))
+    .sort((a, b) => rank(a) - rank(b) || a.slug.localeCompare(b.slug));
+  return [...picked, ...rest].slice(0, Math.max(limit, picked.length));
+}
+
+/** The tracked occupations grouped by status, in the order the statuses are defined. Drafts are left out. */
+export function groupByStatus(occupations: Occupation[]): Record<Status, Occupation[]> {
+  const groups: Record<Status, Occupation[]> = { replaced: [], partial: [], augmented: [], "not-yet": [] };
+  for (const o of occupations) if (!o.draft) groups[o.status].push(o);
+  for (const s of STATUSES) groups[s].sort((a, b) => a.title.localeCompare(b.title));
+  return groups;
 }
