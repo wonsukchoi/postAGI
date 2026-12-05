@@ -141,6 +141,8 @@ The live site ships from the `production` branch. Work happens on `main`; to pub
 
 `npm run purge-cache` and `npm run verify:live` run the last two steps on their own.
 
+`npm run indexnow -- --all` (after a deploy) tells Bing, Naver and Yandex about the pages through [IndexNow](https://www.indexnow.org). Pass URLs instead of `--all` to send only those, and `--dry-run` to see the payload without sending. The key file is `public/<key>.txt`; the key is public by design and lives in `src/lib/indexnow.ts`.
+
 To host your own copy, change the `routes` entry in `wrangler.jsonc` to your domain, or remove it to use a `workers.dev` address.
 
 ## License

@@ -10,7 +10,7 @@ import { StatusSpectrum } from "@/components/StatusSpectrum";
 import { JsonLd } from "@/components/JsonLd";
 import { TableOfContents, type TocItem } from "@/components/TableOfContents";
 import { breadcrumbJsonLd, occupationJsonLd } from "@/lib/jsonld";
-import { REPO_URL } from "@/lib/site";
+import { REPO_URL, MAINTAINER } from "@/lib/site";
 import { pageMetadata } from "@/lib/seo";
 import { taskSourceName } from "@/lib/sources";
 
@@ -74,6 +74,9 @@ export default async function OccupationPage(
   const occ: Occupation | undefined = getOccupation(slug);
   if (!occ) notFound();
 
+  const related = (occ.related ?? [])
+    .map((r) => getOccupation(r))
+    .filter((r): r is Occupation => r !== undefined);
   const paragraphs = occ.evidence.split(/\n\s*\n/);
 
   return (
@@ -97,6 +100,12 @@ export default async function OccupationPage(
           <span>{occ.sources.length} sources</span>
           <span>Updated {occ.updatedAt}</span>
           <span>Sector: {occ.sector}</span>
+          <span>
+            Maintained by{" "}
+            <a href={MAINTAINER.url} rel="author" className="underline underline-offset-2 hover:text-neutral-900">
+              {MAINTAINER.name}
+            </a>
+          </span>
         </div>
         <p className="text-[17px] leading-normal text-neutral-800">{occ.summary}</p>
         <div className="flex flex-wrap gap-2">
@@ -223,6 +232,19 @@ export default async function OccupationPage(
             </li>
           ))}
         </ul>
+        {related.length > 0 && (
+          <p className="text-sm text-neutral-600">
+            Related:{" "}
+            {related.map((r, i) => (
+              <span key={r.slug}>
+                {i > 0 && ", "}
+                <Link href={`/occupations/${r.slug}`} className="underline underline-offset-2 hover:text-neutral-900">
+                  {r.title}
+                </Link>
+              </span>
+            ))}
+          </p>
+        )}
         <a
           href={`${REPO_URL}/blob/main/content/occupations/${occ.slug}.json`}
           className="text-sm text-neutral-600 hover:text-neutral-900"

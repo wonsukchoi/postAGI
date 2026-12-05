@@ -53,6 +53,14 @@ export function getOccupations(): Occupation[] {
     list.push(occ);
   }
 
+  for (const occ of list) {
+    for (const r of occ.related ?? []) {
+      if (!seen.has(r) || r === occ.slug) {
+        throw new Error(`content/occupations/${occ.slug}.json: related "${r}" is not another occupation`);
+      }
+    }
+  }
+
   cache = list;
   return list;
 }

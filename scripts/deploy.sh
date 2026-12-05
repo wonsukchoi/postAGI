@@ -31,7 +31,8 @@ if [ -n "$(git status --porcelain)" ]; then
   exit 1
 fi
 
-npm run build
+# The commit SHA becomes the release name on browser error reports (src/instrumentation-client.ts).
+NEXT_PUBLIC_BUILD_SHA="$(git rev-parse HEAD)" npm run build
 require_production
 
 npx wrangler deploy
