@@ -1,0 +1,78 @@
+{
+  "slug": "physician",
+  "title": "Doctor (physician)",
+  "sector": "Health",
+  "status": "augmented",
+  "summary": "81% of US doctors use AI, mostly for notes and research. BLS projects 4% job growth to 2035, and a trial found GPT-4 access did not improve doctors' diagnostic reasoning.",
+  "metaDescription": "Will AI replace doctors? 81% of US physicians use AI, but BLS projects 4% job growth to 2035 and no source shows fewer doctors. See the evidence.",
+  "tasksAutomatedPct": null,
+  "yearReplaced": null,
+  "confidence": "medium",
+  "updatedAt": "2026-11-29",
+  "draft": false,
+  "aiTools": [
+    {
+      "name": "Microsoft DAX",
+      "description": "Ambient scribe that drafts visit notes. In the UCLA Health trial its time saving was smaller than Nabla's and not statistically significant.",
+      "url": "https://www.uclahealth.org/news/release/ucla-study-finds-ai-scribes-may-reduce-documentation-time"
+    },
+    {
+      "name": "Nabla",
+      "description": "Ambient scribe that drafts visit notes. In the UCLA Health trial it cut time per note by about 9.5% more than the control group.",
+      "url": "https://www.uclahealth.org/news/release/ucla-study-finds-ai-scribes-may-reduce-documentation-time"
+    },
+    {
+      "name": "GPT-4",
+      "description": "General-purpose LLM. Access did not significantly improve physicians' diagnostic reasoning on written vignettes, though GPT-4 alone scored higher than the physicians.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11519755/"
+    }
+  ],
+  "tasks": [
+    {
+      "task": "Drafting clinical visit notes",
+      "status": "augmented",
+      "tool": "Nabla",
+      "sourceUrl": "https://www.uclahealth.org/news/release/ucla-study-finds-ai-scribes-may-reduce-documentation-time"
+    },
+    {
+      "task": "Summarizing medical research and standards of care",
+      "status": "augmented",
+      "sourceUrl": "https://ascopost.com/news/march-2026/ama-survey-finds-rapid-growth-in-physician-ai-adoption/"
+    },
+    {
+      "task": "Diagnostic reasoning on written case vignettes",
+      "status": "augmented",
+      "tool": "GPT-4",
+      "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11519755/"
+    },
+    {
+      "task": "Whole-job automation of a physician's work",
+      "status": "not-yet",
+      "sourceUrl": "https://www.bls.gov/ooh/healthcare/physicians-and-surgeons.htm"
+    }
+  ],
+  "evidence": "Not so far. No source I reviewed shows AI doing a doctor's whole job or reducing the number of US physicians. The US Bureau of Labor Statistics (BLS) counts 862,800 physician and surgeon jobs in 2025 and projects 894,100 in 2035, growth of 4% (31,300 jobs), which it rates as as fast as average. The median pay was $275,930 in May 2025. The BLS page, last modified August 27, 2026, does not mention artificial intelligence or automation.\n\nDoctors are adopting AI, mostly for support work. An American Medical Association (AMA) survey of 1,692 physicians, fielded January 15 to February 2, 2026 and reported by The ASCO Post, found that 81% use AI in their practices, up from 38% in 2023. The most common use was summarizing medical research (39%, up from 13% in 2024). The survey measures use by physicians, not jobs lost.\n\nDocumentation is the clearest case. A randomized trial at UCLA Health (NEJM AI, 2025; figures here are from the UCLA press release of November 26, 2025) gave 238 physicians across 14 specialties either Microsoft DAX, Nabla or usual note-taking, covering 72,000 patient encounters. Nabla cut time per note by about 9.5% more than the control group, a statistically significant gap; DAX showed a smaller drop that was not significant. Both tools showed modest improvements in burnout measures, which the authors say need confirmation. Physicians reported occasional clinically significant inaccuracies, mostly omissions and pronoun errors, and one mild patient safety event was reported. The senior author says the technology needs active physician oversight. This is a single academic center over a short period.\n\nDiagnosis is where a replacement claim would have to show up, and the trial evidence is mixed. In a randomized trial of 50 physicians (JAMA Network Open, October 2024, Goh et al.), access to GPT-4 did not significantly improve diagnostic reasoning on written case vignettes: a median score of 76% with GPT-4 against 74% with conventional resources, an adjusted difference of 2 percentage points (95% CI -4 to 8). In an exploratory comparison, GPT-4 on its own scored 92%, 16 percentage points above the physicians using conventional resources. The authors caution that the study used six vignettes adapted from a 1994 study, curated by clinicians, so it does not reflect real patient encounters, interviewing or data collection, and it tested one model. A strong score on vignettes is not evidence that employers have stopped hiring doctors.\n\nLimits: I found no source measuring physician hiring, pay or headcount against AI use. The AMA survey is self-reported and I read it through a news report of it, not the AMA page itself (the AMA site blocked my request). The status is augmented with medium confidence because the sources agree on direction but none measures headcount effects directly.",
+  "sources": [
+    {
+      "title": "BLS Occupational Outlook Handbook: Physicians and Surgeons",
+      "url": "https://www.bls.gov/ooh/healthcare/physicians-and-surgeons.htm"
+    },
+    {
+      "title": "The ASCO Post: AMA survey finds rapid growth in physician AI adoption (March 2026)",
+      "url": "https://ascopost.com/news/march-2026/ama-survey-finds-rapid-growth-in-physician-ai-adoption/"
+    },
+    {
+      "title": "Goh et al.: Large Language Model Influence on Diagnostic Reasoning, a Randomized Clinical Trial (JAMA Network Open, October 2024)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11519755/"
+    },
+    {
+      "title": "UCLA Health: AI scribes may reduce documentation time and improve physician well-being (November 2025)",
+      "url": "https://www.uclahealth.org/news/release/ucla-study-finds-ai-scribes-may-reduce-documentation-time"
+    }
+  ],
+  "related": [
+    "radiologist",
+    "registered-nurse",
+    "pharmacist"
+  ]
+}

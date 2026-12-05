@@ -53,6 +53,14 @@ export function getOccupations(): Occupation[] {
     list.push(occ);
   }
 
+  for (const occ of list) {
+    for (const r of occ.related ?? []) {
+      if (!seen.has(r) || r === occ.slug) {
+        throw new Error(`content/occupations/${occ.slug}.json: related "${r}" is not another occupation`);
+      }
+    }
+  }
+
   cache = list;
   return list;
 }
@@ -65,17 +73,19 @@ export function getOccupation(slug: string): Occupation | undefined {
  * Other occupation pages to link from one occupation page, so the pages link to each other and
  * not only through the /occupations hub (Search Console 2026-11-20: 24 of 36 sitemap URLs were
  * "unknown" or "discovered, not indexed" two weeks after launch; the occupation pages had no
- * links between them). Same sector first, then same status, then the rest; ties by slug, so the
- * list never changes unless the data does. Drafts are never offered.
+ * links between them). The page's own `related` slugs come first, in file order; the rest is filled
+ * with the same sector, then the same status, then any; ties by slug, so the list never changes
+ * unless the data does. Drafts are never offered.
  */
 export function getRelatedOccupations(slug: string, limit = 4): Occupation[] {
   const all = getOccupations().filter((o) => !o.draft);
   const self = all.find((o) => o.slug === slug);
   const rank = (o: Occupation) => (self && o.sector === self.sector ? 0 : self && o.status === self.status ? 1 : 2);
-  return all
-    .filter((o) => o.slug !== slug)
-    .sort((a, b) => rank(a) - rank(b) || a.slug.localeCompare(b.slug))
-    .slice(0, limit);
+  const picked = (self?.related ?? []).flatMap((r) => all.filter((o) => o.slug === r));
+  const rest = all
+    .filter((o) => o.slug !== slug && !picked.includes(o))
+    .sort((a, b) => rank(a) - rank(b) || a.slug.localeCompare(b.slug));
+  return [...picked, ...rest].slice(0, Math.max(limit, picked.length));
 }
 
 /** The tracked occupations grouped by status, in the order the statuses are defined. Drafts are left out. */

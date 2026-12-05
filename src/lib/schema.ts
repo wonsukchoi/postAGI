@@ -39,19 +39,25 @@ export const CONFIDENCE_DEFINITION: Record<Confidence, string> = {
   high: "Strong, consistent evidence from independent sources that cover the occupation as a whole.",
 };
 
+/**
+ * Source and tool links render as <a href>. Plain z.url() also accepts javascript: and data:
+ * URLs, and the site CSP allows inline script, so only http(s) is allowed.
+ */
+const httpUrl = z.url({ protocol: /^https?$/ });
+
 const slug = z
   .string()
   .regex(/^[a-z0-9]+(?:-[a-z0-9]+)*$/, "slug must be lowercase kebab-case");
 
 export const SourceSchema = z.object({
   title: z.string().min(1),
-  url: z.url(),
+  url: httpUrl,
 });
 
 export const AiToolSchema = z.object({
   name: z.string().min(1),
   description: z.string().min(1),
-  url: z.url(),
+  url: httpUrl,
   /**
    * Optional logo, a file in public/tools/ (e.g. "/tools/fin.png").
    * Without one, the page shows a letter badge. See CONTRIBUTING.md.
@@ -69,7 +75,7 @@ export const TaskSchema = z.object({
   task: z.string().min(1),
   status: z.enum(STATUSES),
   tool: z.string().optional(),
-  sourceUrl: z.url().optional(),
+  sourceUrl: httpUrl.optional(),
 });
 
 export const OccupationSchema = z.object({
@@ -99,6 +105,8 @@ export const OccupationSchema = z.object({
   evidence: z.string().min(1),
   /** Every occupation needs at least one source. */
   sources: z.array(SourceSchema).min(1),
+  /** Slugs of related occupations. Shown as links at the bottom of the page. Each must exist. */
+  related: z.array(slug).optional(),
 });
 
 export type Occupation = z.infer<typeof OccupationSchema>;
