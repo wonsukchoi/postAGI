@@ -39,5 +39,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "yearly",
       priority: 0.5,
     },
+    {
+      url: `${SITE_URL}/privacy`,
+      lastModified: "2026-12-07",
+      changeFrequency: "yearly",
+      priority: 0.3,
+    },
   ];
 }
