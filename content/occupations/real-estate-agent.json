@@ -1,0 +1,121 @@
+{
+  "slug": "real-estate-agent",
+  "title": "Real estate agent",
+  "sector": "Sales",
+  "status": "augmented",
+  "confidence": "low",
+  "tasksAutomatedPct": null,
+  "yearReplaced": null,
+  "updatedAt": "2026-12-07",
+  "draft": false,
+  "summary": "BLS counts 530,600 US real estate agent and broker jobs in 2025 and projects 2% growth to 2035. Most Realtors have tried AI, mostly for listing text; 88% of buyers still used an agent.",
+  "metaDescription": "Will AI replace real estate agents? BLS projects 2% job growth to 2035, and 88% of buyers still used an agent. Most Realtors use AI, mainly for writing.",
+  "aiTools": [
+    {
+      "name": "ChatGPT (OpenAI)",
+      "description": "General-purpose AI chatbot. In the National Association of Realtors' 2025 technology survey (1,241 members, July 2025), 58% of respondents said they had used ChatGPT, the most-used AI tool, ahead of Google's Gemini (20%) and Microsoft's Copilot (15%). Industry-group survey with a 2.5% response rate; no figures on jobs.",
+      "url": "https://cms.nar.realtor/sites/default/files/2025-09/2025-realtors-technology-survey-report-09-18-2025.pdf"
+    },
+    {
+      "name": "Zillow app in ChatGPT",
+      "description": "Home search inside ChatGPT, launched October 6, 2025. Zillow says it delivers listings with photos, maps and pricing and guides users back into Zillow to schedule a tour, connect with an agent or explore financing. Vendor announcement; it routes buyers to agents rather than replacing them, and gives no usage figures.",
+      "url": "https://zillow.mediaroom.com/2025-10-06-Zillow-debuts-the-only-real-estate-app-in-ChatGPT"
+    }
+  ],
+  "tasks": [
+    {
+      "task": "Writing listing descriptions and other marketing content (46% of Realtors, 2025 NAR survey)",
+      "status": "augmented",
+      "tool": "ChatGPT (OpenAI)",
+      "sourceUrl": "https://cms.nar.realtor/sites/default/files/2025-09/2025-realtors-technology-survey-report-09-18-2025.pdf"
+    },
+    {
+      "task": "Answering leads and clients with chatbots (7% of Realtors, 2025 NAR survey)",
+      "status": "not-yet",
+      "sourceUrl": "https://cms.nar.realtor/sites/default/files/2025-09/2025-realtors-technology-survey-report-09-18-2025.pdf"
+    },
+    {
+      "task": "Searching listings for a buyer (the chatbot hands the buyer back to Zillow to contact an agent)",
+      "status": "augmented",
+      "tool": "Zillow app in ChatGPT",
+      "sourceUrl": "https://zillow.mediaroom.com/2025-10-06-Zillow-debuts-the-only-real-estate-app-in-ChatGPT"
+    },
+    {
+      "task": "Representing a buyer or seller through a home sale (88% of buyers and 91% of sellers used an agent, July 2024 to June 2025)",
+      "status": "not-yet",
+      "sourceUrl": "https://www.nar.realtor/newsroom/first-time-home-buyer-share-falls-to-historic-low-of-21-median-age-rises-to-40"
+    }
+  ],
+  "evidence": "Short answer: not so far. AI has not taken over the work of US real estate agents. Most agents who belong to the National Association of Realtors (NAR) have tried AI, mainly to write listing descriptions and other content, but nearly all buyers and sellers still use an agent, and BLS projects slow growth, not decline. The number of agents moves with the housing market, which in 2025 was at a 30-year low, and I found no source that ties any fall in agent numbers to AI. The paragraphs below give the numbers, their sources and their limits.\n\nThis page covers the two BLS occupations real estate sales agents (code 41-9022) and real estate brokers (41-9021). BLS says brokers are licensed to manage their own real estate businesses, while sales agents must work with a broker. Realtors are NAR members, not a separate occupation.\n\nBLS projects little change. The Occupational Outlook Handbook (last modified August 27, 2026) counts 427,000 sales agent jobs and 103,500 broker jobs in 2025, 530,600 together, and projects 2% growth to 538,800 in 2035, \"slower than the average for all occupations\", with about 40,400 openings a year, mostly to replace workers who move to other occupations or leave the labor force. Median pay in May 2025 was $52,830 for agents and $73,220 for brokers, and the Handbook says they \"earn most of their income from commissions on sales.\" It ties demand to the economy and housing costs, saying \"Tighter credit regulations and increasing real estate prices may force some people to continue renting\". The Handbook does not mention AI, automation or technology. More than half are self-employed: 54% of agents and 55% of brokers.\n\nBLS rates both occupations as highly exposed to AI, which is not the same as losing jobs to it. A supplemental table published with the 2025-2035 projections puts real estate sales agents and real estate brokers in the top category, \"Very high\" relative SI exposure (BLS's term for AI), and in the same table projects 1.7% growth for agents and 0.8% for brokers. BLS says \"Exposure does not imply job loss, productivity gains, automation probability, or wage effects\" and \"The exposure categories do not distinguish between SI impacts from automation versus augmentation.\"\n\nWage and salary employment grew from 2019 to 2023 and dipped slightly by 2025. The BLS Occupational Employment and Wage Statistics (OEWS) survey counted 162,330 real estate sales agents in May 2019, 197,720 in May 2023 and 193,370 in May 2025, about 19% more in 2025 than in 2019. It counted 42,730 brokers in 2019, 51,350 in 2023 (relative standard error 12.9%) and 46,100 in 2025. These figures cover only a minority of the field, because \"The survey does not cover the self-employed,\" and BLS says it \"does not encourage the use of OEWS data for time-series analysis.\"\n\nNAR membership, which includes self-employed agents, has fallen a little from its peak. NAR reported on June 25, 2026 that \"As of June 18, NAR membership stood at 1,439,163, down only slightly from 1,463,352 a year ago\", about 2% fewer, with the peak in 2022 at about 1.5 million. NAR gives no cause. Two other changes hit the business in the same years. Existing-home sales totaled 4.06 million in 2025, essentially flat versus 2024, when they had sunk to the lowest level since 1995, which the Associated Press (January 14, 2026) puts down to high prices and mortgage rates. And NAR's settlement of the commission lawsuits changed how buyer agents are paid: its MLS policy changes went into effect on August 17, 2024, prohibiting offers of compensation on an MLS and requiring written agreements with buyers.\n\nAgents are using AI, mostly for writing. NAR's 2025 Realtors Technology Survey (a random sample of 49,233 members invited in July 2025; 1,241 usable responses, a 2.5% response rate, margin of error plus or minus 2.78%) found that 20% used AI daily, 22% weekly and 27% a few times a month, while 32% had not actively tried AI for their business. 46% used AI-generated content such as listing descriptions, 21% a CRM with AI-powered insights and 7% chatbots for lead capture or client communication. 58% had used ChatGPT. Asked about the impact of AI on their business, 17% said significantly positive, 33% moderately positive and 46% neutral or no noticeable impact. NAR is the agents' trade group, and with a 2.5% response rate the respondents may be the more tech-minded members.\n\nBuyers and sellers still use agents. NAR's 2025 Profile of Home Buyers and Sellers (a mailed survey of transactions from July 2024 to June 2025; 6,103 responses from primary residence buyers, 3.5% adjusted response rate) found that \"88% of all home buyers used an agent or broker\" and \"91% of sellers used an agent – equal to the highest percentage on record.\" Zillow is building AI around agents rather than past them: its app in ChatGPT, launched October 6, 2025, delivers listings and then \"guides you seamlessly back into Zillow to schedule a tour, connect with an agent or explore financing.\"\n\nLimits: OEWS leaves out the self-employed majority, and BLS does not recommend it for time series. The AI-use figures and the buyer and seller figures come from NAR, the agents' trade group, from surveys with low response rates, and the AI figures cover only NAR members. I found no independent survey of AI use by real estate agents, no study that measures AI's effect on how many homes an agent handles, and no source that separates any effect of AI on agent numbers from the slow housing market and the commission settlement.\n\nThe status is augmented. Most surveyed Realtors use AI at least a few times a month, mainly for listing descriptions and other writing, and half report a positive effect, while showing homes, negotiating and guiding clients through a sale remain with people, nearly all buyers and sellers still use an agent, and BLS projects slight growth. Not yet is arguable, since AI does none of the core work of representing a client; augmented wins because AI use is common in the parts of the job it does touch. Confidence is low: the evidence on AI use comes from one trade-group survey with a 2.5% response rate, the government data cover only wage and salary workers, and no independent source measures AI's effect on the occupation.",
+  "sources": [
+    {
+      "title": "BLS Occupational Outlook Handbook: Real Estate Brokers and Sales Agents (last modified August 27, 2026)",
+      "url": "https://www.bls.gov/ooh/sales/real-estate-brokers-and-sales-agents.htm"
+    },
+    {
+      "title": "BLS Employment Projections: SI exposure categories and 2025-35 employment projections, supplemental table (XLSX)",
+      "url": "https://www.bls.gov/emp/ind-occ-matrix/ai-exposure-categories.xlsx"
+    },
+    {
+      "title": "BLS Employment Projections: AI exposure categories (methodology and limitations, last modified November 30, 2026)",
+      "url": "https://www.bls.gov/emp/publications/ai-exposure-categories.htm"
+    },
+    {
+      "title": "BLS OEWS: 41-9022 Real Estate Sales Agents (May 2019)",
+      "url": "https://www.bls.gov/oes/2019/may/oes419022.htm"
+    },
+    {
+      "title": "BLS OEWS: 41-9022 Real Estate Sales Agents (May 2023)",
+      "url": "https://www.bls.gov/oes/2023/may/oes419022.htm"
+    },
+    {
+      "title": "BLS OEWS: 41-9021 Real Estate Brokers (May 2019)",
+      "url": "https://www.bls.gov/oes/2019/may/oes419021.htm"
+    },
+    {
+      "title": "BLS OEWS: 41-9021 Real Estate Brokers (May 2023)",
+      "url": "https://www.bls.gov/oes/2023/may/oes419021.htm"
+    },
+    {
+      "title": "BLS Public Data API: OEWS national employment, Real Estate Sales Agents 41-9022 (May 2025)",
+      "url": "https://api.bls.gov/publicAPI/v2/timeseries/data/OEUN000000000000041902201"
+    },
+    {
+      "title": "BLS Public Data API: OEWS national employment, Real Estate Brokers 41-9021 (May 2025)",
+      "url": "https://api.bls.gov/publicAPI/v2/timeseries/data/OEUN000000000000041902101"
+    },
+    {
+      "title": "BLS: OEWS frequently asked questions (read December 7, 2026)",
+      "url": "https://www.bls.gov/oes/oes_ques.htm"
+    },
+    {
+      "title": "National Association of Realtors: 2025 Realtors Technology Survey (September 18, 2025, industry group)",
+      "url": "https://cms.nar.realtor/sites/default/files/2025-09/2025-realtors-technology-survey-report-09-18-2025.pdf"
+    },
+    {
+      "title": "National Association of Realtors: First-Time Home Buyer Share Falls to Historic Low of 21%, Median Age Rises to 40 (2025 Profile of Home Buyers and Sellers, November 4, 2025, industry group)",
+      "url": "https://www.nar.realtor/newsroom/first-time-home-buyer-share-falls-to-historic-low-of-21-median-age-rises-to-40"
+    },
+    {
+      "title": "Realtor Magazine (NAR): Even in a Tougher Market, Realtors Are Holding Their Ground (Melissa Dittmann Tracey, June 25, 2026)",
+      "url": "https://nar.realtor/news/real-estate-news/even-in-a-tougher-market-realtors-are-holding-their-ground"
+    },
+    {
+      "title": "National Association of Realtors: NAR settlement FAQs",
+      "url": "https://www.nar.realtor/the-facts/nar-settlement-faqs"
+    },
+    {
+      "title": "PBS NewsHour (Associated Press): 2025 home sales stuck at 30-year low (Alex Veiga, January 14, 2026)",
+      "url": "https://www.pbs.org/newshour/economy/2025-home-sales-stuck-at-30-year-low"
+    },
+    {
+      "title": "Zillow: Zillow debuts the only real estate app in ChatGPT (October 6, 2025, vendor press release)",
+      "url": "https://zillow.mediaroom.com/2025-10-06-Zillow-debuts-the-only-real-estate-app-in-ChatGPT"
+    }
+  ],
+  "related": [
+    "sales-representative",
+    "loan-officer",
+    "insurance-underwriter"
+  ]
+}
