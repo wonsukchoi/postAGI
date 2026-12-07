@@ -24,12 +24,17 @@ describe("getRelatedOccupations", () => {
     }
   });
 
-  it("puts same-sector occupations first", () => {
-    const finance = live.find((o) => live.filter((x) => x.sector === o.sector).length >= 3)!;
-    const sameSector = live.filter((x) => x.sector === finance.sector && x.slug !== finance.slug).length;
-    const rel = getRelatedOccupations(finance.slug);
-    const lead = Math.min(4, sameSector);
-    assert.ok(rel.slice(0, lead).every((r) => r.sector === finance.sector));
+  it("keeps hand-picked links first, then fills from the same sector", () => {
+    for (const o of live) {
+      const picked = o.related?.length ?? 0;
+      const rel = getRelatedOccupations(o.slug);
+      assert.deepEqual(rel.slice(0, picked).map((r) => r.slug), o.related ?? [], o.slug);
+      const sameSectorLeft = live.filter(
+        (x) => x.sector === o.sector && x.slug !== o.slug && !o.related?.includes(x.slug),
+      ).length;
+      const filled = rel.slice(picked, picked + sameSectorLeft);
+      assert.ok(filled.every((r) => r.sector === o.sector), o.slug);
+    }
   });
 
   it("is stable between calls", () => {
