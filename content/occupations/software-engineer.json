@@ -1,0 +1,199 @@
+{
+  "slug": "software-engineer",
+  "title": "Software engineer",
+  "sector": "Software",
+  "status": "augmented",
+  "confidence": "medium",
+  "tasksAutomatedPct": null,
+  "yearReplaced": null,
+  "updatedAt": "2026-12-07",
+  "draft": false,
+  "summary": "US software developer jobs rose to 1,687,890 in May 2025 and BLS projects 10% growth to 2035. AI coding tools are common; young developers and programmers have lost ground.",
+  "metaDescription": "Will AI replace software engineers? US software developer jobs reached 1.69 million in 2025 and BLS projects 10% growth, but young developers fared worse.",
+  "aiTools": [
+    {
+      "name": "GitHub Copilot",
+      "description": "AI coding assistant. GitHub's documentation says its cloud agent can research a repository, plan changes and implement them in the background, and warns that it can produce incorrect code, including code with security vulnerabilities. In Stack Overflow's 2026 survey (self-selected, all developers), 59% named it among their agents of choice. Vendor documentation; no figures on jobs.",
+      "url": "https://docs.github.com/en/copilot/concepts/agents/coding-agent/about-coding-agent"
+    },
+    {
+      "name": "Claude Code (Anthropic)",
+      "description": "Agentic coding tool that, in Anthropic's words, reads your codebase, edits files, runs commands, and integrates with your development tools. In Stack Overflow's 2026 survey (self-selected, all developers), 66% named it among their agents of choice; the post does not state the base. Vendor documentation; no figures on jobs.",
+      "url": "https://code.claude.com/docs/en/overview"
+    }
+  ],
+  "tasks": [
+    {
+      "task": "Writing code with AI code completions during everyday work (field trials at three large employers)",
+      "status": "augmented",
+      "tool": "GitHub Copilot",
+      "sourceUrl": "https://economics.mit.edu/sites/default/files/inline-files/draft_copilot_experiments.pdf"
+    },
+    {
+      "task": "Implementing a scoped change in the background and proposing it for review",
+      "status": "augmented",
+      "tool": "GitHub Copilot",
+      "sourceUrl": "https://docs.github.com/en/copilot/concepts/agents/coding-agent/about-coding-agent"
+    },
+    {
+      "task": "Building features and fixing bugs across a codebase from plain-language requests",
+      "status": "augmented",
+      "tool": "Claude Code (Anthropic)",
+      "sourceUrl": "https://code.claude.com/docs/en/overview"
+    },
+    {
+      "task": "Working on tasks in large, mature open-source projects (experienced developers)",
+      "status": "augmented",
+      "sourceUrl": "https://metr.org/blog/2026-02-24-uplift-update/"
+    }
+  ],
+  "evidence": "This page covers software developers and engineers as one group, using the BLS occupation Software Developers (code 15-1252). There is no separate official code for software engineers: O*NET, the Department of Labor's occupation database, lists \"Software Engineer\" and \"Software Development Engineer\" among the reported job titles for Software Developers (15-1252.00), which it describes as workers who \"Research, design, and develop computer and network software or specialized utility programs.\" Two neighbouring codes are separate and are counted separately below: software quality assurance analysts and testers (15-1253) and computer programmers (15-1251). Web developers (15-1254) have their own page on this site, and the junior software developer page covers young and entry-level developers in more detail; this page refers to that evidence only briefly.\n\nBLS still projects growth, though less than a year ago. The Occupational Outlook Handbook (last modified November 30, 2026) counts 1,717,800 software developer jobs in 2025, a median wage of $135,980 in May 2025, and projects 10% growth to 1,892,600 jobs in 2035. For developers, testers and quality assurance analysts together it projects 10% growth and about 106,100 openings a year. It ties demand to the continued expansion of software development for artificial intelligence (BLS writes \"Super Intelligence or SI (also known as artificial intelligence or AI)\"), the Internet of Things, robotics and other automation, and to security software. The page does not mention AI coding assistants. The previous projections were higher: a BLS Economics Daily article of July 16, 2026, on the 2024-2034 round, said \"The number of software developers is projected to grow by 15.8 percent over this period.\" The new 2025-2035 table gives 10.2%. I found no BLS text explaining the change. BLS puts 1.5% of software developers as self-employed.\n\nComputer programmers, a smaller and separate code, are a different story. The Handbook (last modified November 30, 2026) projects their jobs to fall 7% from 110,800 in 2025. It says many companies are expected to use SI \"to automate repetitive programming tasks\" and that \"some higher skilled programming tasks will likely shift to other workers, such as software developers\".\n\nWage and salary employment of software developers grew through May 2025, with a pause in 2024. The BLS Occupational Employment and Wage Statistics (OEWS) survey counted 1,364,180 software developers in May 2021, 1,534,790 in 2022, 1,656,880 in 2023, 1,654,440 in 2024 and 1,687,890 in 2025, about 24% more in 2025 than in 2021. Before 2021, OEWS published only a combined code, 15-1256 Software Developers and Software Quality Assurance Analysts and Testers: 1,406,870 in May 2019 and 1,476,800 in May 2020. Developers and testers added together came to 1,554,300 in 2021 and 1,874,630 in 2025. Testers alone fell from 203,040 in 2023 to 186,740 in 2025, about 8%. Computer programmers fell every year: 152,610 in 2021, 132,740 in 2022, 120,370 in 2023, 109,870 in 2024 and 92,230 in 2025, about 40% fewer. The fall in programmers had already begun between May 2021 and May 2022, and I cannot tell how much of it is employers reporting the same people as software developers.\n\nThese are survey estimates (the software developer figures have relative standard errors of 0.4% to 0.7%). OEWS does not cover the self-employed, and BLS says it \"does not encourage the use of OEWS data for time-series analysis.\" OEWS switched to a new estimation method, MB3, with the May 2021 estimates, so the 2021-2025 series is on one method. The May 2024 release excluded Colorado substate data, and BLS said national data may be marginally affected.\n\nJob postings fell further than jobs and have only partly recovered. Indeed Hiring Lab (Guillermo Gallacher, July 8, 2026) reports that US software development postings \"remain about 27.5% below their pre-pandemic level\" of February 2020, even after rising almost 15% since late February 2025 while overall postings fell 7%. It says 71% of the increase from May 2025 to May 2026 came from senior roles and 37% from jobs with AI in the title. The author notes that \"Correlation does not imply causation\". Postings measure advertised openings, not employment.\n\nThe clearest sign of strain is among young workers, and its cause is disputed. Brynjolfsson, Chandar and Chen (Stanford, August 2026, ADP payroll data through June 2026) find \"no evidence of widespread, economy-wide job displacement\", but employment of workers aged 22 to 25 in AI-exposed occupations is 19% below where it would be had it kept pace with less-exposed peers, mainly through reduced hiring. They call these early, descriptive indicators, not causal estimates. For software developers specifically, they report that pay for 22-25 year-olds grew somewhat faster than for older workers after ChatGPT, which they say may partly reflect firms cutting hiring of lower-paid engineers. They also mention a 2022 change to the tax treatment of software development costs (Internal Revenue Code section 174) as a possible brake on tech hiring, though their results hold when computer occupations are excluded. Anthropic researchers Massenkoff and McCrory (March 5, 2026; vendor research using Claude usage data) found \"no systematic increase in unemployment for highly exposed workers since late 2022\" and \"suggestive evidence that hiring of younger workers has slowed in exposed occupations\", a result they call just barely statistically significant. Their observed-exposure measure ranks computer programmers first, at 75%; software developers are not listed in the article. This site's junior software developer page covers this evidence in more detail.\n\nBLS rates all three software codes as highly exposed to AI, which is not the same as losing jobs to it. A supplemental table published with the 2025-2035 projections puts software developers, quality assurance analysts and testers, and computer programmers in the top category, \"Very high\" relative SI exposure. BLS builds the rating from three theoretical measures of what AI could do and two measures of observed use (one from Anthropic, one from Microsoft). It says \"Exposure does not imply job loss, productivity gains, automation probability, or wage effects\" and that the categories \"do not distinguish between SI impacts from automation versus augmentation.\" The same table projects 10.2% growth for software developers and a 7.3% decline for programmers.\n\nAI coding tools are in common use. The Stack Overflow Developer Survey is self-selected, with respondents \"recruited primarily through channels owned by Stack Overflow.\" Its 2025 edition (49,009 responses, fielded May 29 to June 23, 2025) found that 84% of respondents were using or planning to use AI tools in their development process, that 51% of professional developers used them daily, and that more distrusted the accuracy of AI tools (46%) than trusted it (33%). Stack Overflow's post on its 2026 results (October 6, 2026) says the agents of choice are Claude Code (66%) and GitHub Copilot (59%), without stating the base for those shares. The tools now do more than suggest lines: GitHub's documentation says Copilot \"can research a repository, plan changes, and implement them in the background\", and warns that it \"can produce incorrect or suboptimal code, including code that contains security vulnerabilities.\" Anthropic's documentation describes Claude Code as a tool that \"reads your codebase, edits files, runs commands, and integrates with your development tools.\" These are vendor descriptions, and none of these sources measures jobs.\n\nControlled studies measure speed, and the results run in both directions. The largest field evidence comes from Cui, Demirer, Jaffe, Musolff, Peng and Salz (draft, February 2025), who pooled three randomized trials at Microsoft, Accenture and an anonymous Fortune 100 company in which a random subset of developers got GitHub Copilot code completions. Across 4,867 developers they report \"a 26.08% increase (SE: 10.3%) in completed tasks\", note that each experiment is noisy, and find that less experienced developers adopted the tool more and gained more. Two of the six authors work at Microsoft. In an earlier lab test (Peng, Kalliamvakou, Cihon and Demirer, arXiv, February 13, 2023), developers asked to implement an HTTP server in JavaScript finished 55.8% faster with Copilot. METR's randomized trial (Becker, Rush, Barnes and Rein, arXiv, July 2025) gave 16 experienced open-source developers 246 tasks in their own mature projects: allowing early-2025 AI tools, mainly Cursor Pro with Claude 3.5/3.7 Sonnet, increased completion time by 19%, although the developers estimated afterwards that AI had cut it by 20%. METR's follow-up (February 24, 2026; 57 developers, more than 800 tasks) estimated time changes of -18% for returning developers (95% interval -38% to +9%) and -4% for new ones (-15% to +9%), but the authors call the data \"an unreliable signal of the current productivity effect of AI tools\", partly because developers who expect the most from AI are declining to take part.\n\nLimits: OEWS counts only wage and salary jobs, its 15-1252 series begins in 2021, and moves between the programmer, developer and tester codes cannot be separated from real changes. The employment data stop at May 2025 and the payroll research at June 2026, so a fall after those dates would not show yet. The productivity studies use tools from 2022 to early 2026 and measure tasks, not headcount; the largest one has Microsoft co-authors. The usage figures come from self-selected surveys and vendor documentation. I found no source that measures how many software developer jobs AI has removed, and no source that separates AI from the post-2022 tech hiring slowdown, interest rates or the tax change.\n\nThe status is augmented. AI coding tools are in common use and measurably speed up some tasks, but software developer employment in the BLS survey rose through May 2025, BLS still projects 10% growth to 2035, and Anthropic's analysis found no systematic increase in unemployment among highly exposed workers. Confidence is medium: independent government, academic and industry sources agree that overall headcount has not fallen, but young workers' employment and postings are weak, BLS lowered its projection from 15.8% to 10% without saying why, and the 40% fall in computer programmers shows that parts of the field are shrinking.",
+  "sources": [
+    {
+      "title": "BLS Occupational Outlook Handbook: Software Developers, Quality Assurance Analysts, and Testers (last modified November 30, 2026)",
+      "url": "https://www.bls.gov/ooh/computer-and-information-technology/software-developers.htm"
+    },
+    {
+      "title": "BLS Occupational Outlook Handbook: Computer Programmers (last modified November 30, 2026)",
+      "url": "https://www.bls.gov/ooh/computer-and-information-technology/computer-programmers.htm"
+    },
+    {
+      "title": "O*NET OnLine: 15-1252.00 Software Developers",
+      "url": "https://www.onetonline.org/link/summary/15-1252.00"
+    },
+    {
+      "title": "BLS The Economics Daily: Artificial intelligence, information technology, and employment, 2024-34 (July 16, 2026)",
+      "url": "https://www.bls.gov/opub/ted/2026/artificial-intelligence-information-technology-and-employment-2024-34.htm"
+    },
+    {
+      "title": "BLS Employment Projections: AI exposure categories (methodology and limitations, last modified November 30, 2026)",
+      "url": "https://www.bls.gov/emp/publications/ai-exposure-categories.htm"
+    },
+    {
+      "title": "BLS Employment Projections: SI exposure categories and 2025-35 employment projections, supplemental table (XLSX)",
+      "url": "https://www.bls.gov/emp/ind-occ-matrix/ai-exposure-categories.xlsx"
+    },
+    {
+      "title": "BLS OEWS: 15-1252 Software Developers (May 2021)",
+      "url": "https://www.bls.gov/oes/2021/may/oes151252.htm"
+    },
+    {
+      "title": "BLS OEWS: 15-1252 Software Developers (May 2022)",
+      "url": "https://www.bls.gov/oes/2022/may/oes151252.htm"
+    },
+    {
+      "title": "BLS OEWS: 15-1252 Software Developers (May 2023)",
+      "url": "https://www.bls.gov/oes/2023/may/oes151252.htm"
+    },
+    {
+      "title": "BLS OEWS: 15-1253 Software Quality Assurance Analysts and Testers (May 2021)",
+      "url": "https://www.bls.gov/oes/2021/may/oes151253.htm"
+    },
+    {
+      "title": "BLS OEWS: 15-1253 Software Quality Assurance Analysts and Testers (May 2022)",
+      "url": "https://www.bls.gov/oes/2022/may/oes151253.htm"
+    },
+    {
+      "title": "BLS OEWS: 15-1253 Software Quality Assurance Analysts and Testers (May 2023)",
+      "url": "https://www.bls.gov/oes/2023/may/oes151253.htm"
+    },
+    {
+      "title": "BLS OEWS: 15-1251 Computer Programmers (May 2021)",
+      "url": "https://www.bls.gov/oes/2021/may/oes151251.htm"
+    },
+    {
+      "title": "BLS OEWS: 15-1251 Computer Programmers (May 2022)",
+      "url": "https://www.bls.gov/oes/2022/may/oes151251.htm"
+    },
+    {
+      "title": "BLS OEWS: 15-1251 Computer Programmers (May 2023)",
+      "url": "https://www.bls.gov/oes/2023/may/oes151251.htm"
+    },
+    {
+      "title": "BLS OEWS: 15-1256 Software Developers and Software Quality Assurance Analysts and Testers (May 2020)",
+      "url": "https://www.bls.gov/oes/2020/may/oes151256.htm"
+    },
+    {
+      "title": "BLS OEWS: 15-1256 Software Developers and Software Quality Assurance Analysts and Testers (May 2019)",
+      "url": "https://www.bls.gov/oes/2019/may/oes151256.htm"
+    },
+    {
+      "title": "BLS: Occupational Employment and Wages, May 2024 (news release, April 2, 2025)",
+      "url": "https://www.bls.gov/news.release/archives/ocwage_04022025.htm"
+    },
+    {
+      "title": "BLS: Occupational Employment and Wages, May 2025 news release, Table 1 (May 15, 2026)",
+      "url": "https://www.bls.gov/news.release/archives/ocwage_05152026.htm"
+    },
+    {
+      "title": "BLS Public Data API: OEWS national employment, Software Developers 15-1252 (May 2025)",
+      "url": "https://api.bls.gov/publicAPI/v2/timeseries/data/OEUN000000000000015125201"
+    },
+    {
+      "title": "BLS Public Data API: OEWS national employment, Software Quality Assurance Analysts and Testers 15-1253 (May 2025)",
+      "url": "https://api.bls.gov/publicAPI/v2/timeseries/data/OEUN000000000000015125301"
+    },
+    {
+      "title": "BLS Public Data API: OEWS national employment, Computer Programmers 15-1251 (May 2025)",
+      "url": "https://api.bls.gov/publicAPI/v2/timeseries/data/OEUN000000000000015125101"
+    },
+    {
+      "title": "BLS: OEWS frequently asked questions (read December 7, 2026)",
+      "url": "https://www.bls.gov/oes/oes_ques.htm"
+    },
+    {
+      "title": "Indeed Hiring Lab: AI and Job Postings: From Destruction to Creation? (Guillermo Gallacher, July 8, 2026)",
+      "url": "https://hiringlab.indeed.com/2026/07/08/ai-and-job-postings-from-destruction-to-creation/"
+    },
+    {
+      "title": "Brynjolfsson, Chandar and Chen: Canaries in the Coal Mine? Six Facts about the Recent Employment Effects of Artificial Intelligence (Stanford Digital Economy Lab, August 2026)",
+      "url": "https://digitaleconomy.stanford.edu/app/uploads/2026/08/Canaries_August2026.pdf"
+    },
+    {
+      "title": "Anthropic: Labor market impacts of AI: A new measure and early evidence (Massenkoff and McCrory, March 5, 2026, vendor research)",
+      "url": "https://www.anthropic.com/research/labor-market-impacts"
+    },
+    {
+      "title": "Stack Overflow: 2025 Developer Survey, AI section (survey fielded May 29 to June 23, 2025)",
+      "url": "https://survey.stackoverflow.co/2025/ai"
+    },
+    {
+      "title": "Stack Overflow: 2025 Developer Survey, methodology (read December 7, 2026)",
+      "url": "https://survey.stackoverflow.co/2025/methodology"
+    },
+    {
+      "title": "Stack Overflow Blog: The results of the 2026 Developer Survey are here (October 6, 2026)",
+      "url": "https://stackoverflow.blog/2026/10/06/the-results-of-the-2026-developer-survey-are-here/"
+    },
+    {
+      "title": "GitHub Docs: About GitHub Copilot cloud agent (vendor documentation)",
+      "url": "https://docs.github.com/en/copilot/concepts/agents/coding-agent/about-coding-agent"
+    },
+    {
+      "title": "Claude Code Docs: Overview (vendor documentation)",
+      "url": "https://code.claude.com/docs/en/overview"
+    },
+    {
+      "title": "Cui, Demirer, Jaffe, Musolff, Peng and Salz: The Effects of Generative AI on High-Skilled Work: Evidence from Three Field Experiments with Software Developers (draft, February 2025)",
+      "url": "https://economics.mit.edu/sites/default/files/inline-files/draft_copilot_experiments.pdf"
+    },
+    {
+      "title": "arXiv: The Impact of AI on Developer Productivity: Evidence from GitHub Copilot (Peng, Kalliamvakou, Cihon and Demirer, February 13, 2023)",
+      "url": "https://arxiv.org/abs/2302.06590"
+    },
+    {
+      "title": "arXiv: Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity (Becker, Rush, Barnes and Rein, METR, v2, July 25, 2025)",
+      "url": "https://arxiv.org/abs/2507.09089"
+    },
+    {
+      "title": "METR: update on AI uplift for experienced open-source developers (February 24, 2026)",
+      "url": "https://metr.org/blog/2026-02-24-uplift-update/"
+    }
+  ],
+  "related": [
+    "junior-software-developer",
+    "web-developer",
+    "data-analyst",
+    "cybersecurity-analyst"
+  ]
+}

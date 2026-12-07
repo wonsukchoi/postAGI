@@ -71,5 +71,8 @@
       "title": "GitHub Docs: About GitHub Copilot cloud agent (vendor documentation)",
       "url": "https://docs.github.com/en/copilot/concepts/agents/coding-agent/about-coding-agent"
     }
+  ],
+  "related": [
+    "software-engineer"
   ]
 }
