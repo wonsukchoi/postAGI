@@ -1,0 +1,150 @@
+{
+  "slug": "data-analyst",
+  "title": "Data analyst",
+  "sector": "Software",
+  "status": "augmented",
+  "confidence": "low",
+  "tasksAutomatedPct": null,
+  "yearReplaced": null,
+  "updatedAt": "2026-12-07",
+  "draft": false,
+  "summary": "No BLS code covers data analysts. Data scientist jobs, the nearest code, rose from 105,980 in 2021 to 262,440 in 2025, and BLS projects 35% growth. AI mainly speeds up analysis.",
+  "metaDescription": "Will AI replace data analysts? Data scientist jobs, the nearest BLS code, grew every year to 262,440 in 2025, and BLS projects 35% growth by 2035.",
+  "aiTools": [
+    {
+      "name": "Copilot in Power BI (Microsoft)",
+      "description": "Generative AI in Microsoft's business intelligence software. Microsoft's documentation says business users can ask it for ad hoc analyses, visuals and report summaries, tasks it calls similar to what you might ask your analyst to do, and warns it can return generic or inaccurate results if the data model is not prepared. Vendor documentation; no usage figures.",
+      "url": "https://learn.microsoft.com/en-us/power-bi/create-reports/copilot-introduction"
+    },
+    {
+      "name": "ChatGPT data analysis (OpenAI)",
+      "description": "ChatGPT can analyze uploaded spreadsheets and other data files, answer questions about the data and create tables and charts, according to OpenAI's help page. Vendor documentation; no figures on how many analysts use it.",
+      "url": "https://help.openai.com/en/articles/8437071-data-analysis-with-chatgpt"
+    }
+  ],
+  "tasks": [
+    {
+      "task": "Answering follow-up questions about an existing report and drawing quick visuals",
+      "status": "augmented",
+      "tool": "Copilot in Power BI (Microsoft)",
+      "sourceUrl": "https://learn.microsoft.com/en-us/power-bi/create-reports/copilot-introduction"
+    },
+    {
+      "task": "Analyzing an uploaded spreadsheet and producing tables and charts",
+      "status": "augmented",
+      "tool": "ChatGPT data analysis (OpenAI)",
+      "sourceUrl": "https://help.openai.com/en/articles/8437071-data-analysis-with-chatgpt"
+    },
+    {
+      "task": "Writing a database query, drawing the chart and summarizing it (lab test on benchmark questions)",
+      "status": "augmented",
+      "tool": "GPT-4",
+      "sourceUrl": "https://arxiv.org/abs/2305.15038"
+    }
+  ],
+  "evidence": "There is no official occupation called data analyst, so this page uses the nearest codes and says which. A search for \"data analyst\" in O*NET, the Department of Labor's occupation database, returns no occupation with that title; it ranks Data Scientists (15-2051.00) first and Business Intelligence Analysts (15-2051.01) second, and O*NET files business intelligence analysts, whose reported job titles include business analyst and business intelligence analyst, under the same 15-2051 code. BLS describes data scientists as workers who \"use analytical tools and techniques to extract meaningful insights from data\": they collect, clean and analyze data, build and test models, use visualization software to present findings and make recommendations to stakeholders. This page therefore uses data scientists (15-2051) as its main proxy. Two other codes hold some people with analyst titles. Operations research analysts (15-2031, 113,100 jobs in 2025 in the BLS Occupational Outlook Handbook) \"use mathematics and logic to help solve complex issues\". Market research analysts and marketing specialists (13-1161, 952,700 jobs in 2025) study consumer preferences and business conditions, but the code is much wider than data work: O*NET's reported job titles for it run from market research analyst to content strategist and communications specialist. I did not add these codes together, because nobody knows how many data analysts each one holds. Neither Handbook page mentions AI.\n\nBLS projects strong growth for data scientists and names AI as a reason. The Handbook (last modified November 30, 2026) counts 275,600 data scientist jobs in 2025, a median wage of $120,230 in May 2025, and projects 35% growth from 2025 to 2035, much faster than the 3% for all occupations, with about 24,800 openings a year. It ties the growth to demand for data-driven decisions and says firms are expected to keep integrating AI-based systems into their workflows, with data scientists needed to help businesses use them. A BLS Economics Daily article of July 16, 2026, on the previous (2024-2034) projections, said adoption of AI, including generative AI tools, \"is expected to fuel strong job growth among computer and mathematical occupations\" and gave data scientists 33.5% growth, while office and administrative support jobs such as customer service representatives were projected to shrink. BLS projects 12% growth for operations research analysts and 7% for market research analysts and marketing specialists from 2025 to 2035.\n\nBLS also rates these occupations as highly exposed to AI, which is not the same as losing jobs to it. A supplemental table published with the 2025-2035 projections puts data scientists, operations research analysts, market research analysts and marketing specialists, and statisticians all in the top category, \"Very high\" relative AI exposure. BLS builds the rating from three theoretical measures of what AI could do and two measures of observed AI use, and says exposure \"does not imply job loss, productivity gains, automation probability, or wage effects\". The same table still projects 34.6% growth for data scientists.\n\nWage and salary employment in the data scientist code rose every year from May 2021 to May 2025. The BLS Occupational Employment and Wage Statistics (OEWS) survey counted 105,980 data scientists in May 2021, 159,630 in 2022, 192,710 in 2023, 233,440 in 2024 and 262,440 in 2025. In May 2020, OEWS published only a combined code, 15-2098 Data Scientists and Mathematical Science Occupations, All Other, with 59,680 jobs in May 2020. I cannot tell how much of the rise is new jobs and how much is employers moving existing analysts into a new code. BLS does not encourage the use of OEWS data for time-series analysis, and the May 2024 release excluded Colorado data. The two neighbouring codes also grew from May 2024 to May 2025: operations research analysts from 107,760 to 108,510 and market research analysts and marketing specialists from 861,140 to 899,580.\n\nAI is used heavily for the kind of work data analysts do, but the usage data are not specific to them. Microsoft Research authors (Tomlinson and others, arXiv, version 4, September 9, 2025) classified 200,000 anonymized Bing Copilot conversations against O*NET work activities. Data scientists scored 0.357 on their AI applicability score, 19th in their table of the 40 highest-scoring occupations; market research analysts and marketing specialists scored 0.350. The authors write that it is tempting to read high scores as future job or wage loss and that \"This would be a mistake\", citing ATMs, after which bank teller jobs rose. Indeed's Hiring Lab reported on January 22, 2026 that 45% of US data and analytics job postings mentioned AI in December 2025, the highest among the sectors it analyzed, but its keyword basket includes \"Machine Learning\" and \"Data Science\", terms that data postings often contain anyway, so this measures demand for AI skills more than replacement. The same report says total tech postings ended 2025 34% below pre-pandemic levels; it gives no level for data and analytics postings.\n\nMainstream tools now do routine analysis on request. Microsoft's documentation for Copilot in Power BI says business users can ask for ad hoc analyses, visuals and report summaries, and that \"All these tasks are similar to what you might ask your analyst to do when you have follow-up questions about a report they made.\" The same page warns that without preparation of the underlying data model Copilot can misinterpret the data and return generic or inaccurate results. OpenAI's help page says ChatGPT can analyze uploaded spreadsheets, answer questions about the data and create tables and charts. Neither company gives usage figures for analysts.\n\nThe one controlled comparison I found is small and old. Cheng, Li and Bing (Alibaba DAMO Academy; arXiv, version 2, October 23, 2023) had GPT-4 (gpt-4-0314) and five paid human data analysts (two senior, two junior and one intern) answer 100 random questions from the NvBench dataset: write the query, draw the chart and summarize the findings. GPT-4 performed comparably overall, beat the junior and intern analysts on most metrics, and still trailed the senior analysts on figure correctness, figure aesthetics and analysis correctness. It was much faster, and its cost was about 0.45% of a senior analyst's and 0.71% of a junior's, using Singapore salaries. The authors say their aim is not to replace data analysts and that the question has no definitive answer yet. The authors also found that GPT-4 sometimes stated wrong numbers in a confident tone. The benchmark questions were narrow; on five open-ended business questions, the authors ranked the senior analyst first three times and GPT-4 first twice, with the junior analyst last each time.\n\nLimits: no official statistic counts data analysts, so every employment figure here is for a proxy code, and the data scientist code may hold many people who would not call themselves data analysts, and miss many who would. The OEWS series is short and starts with a new code. The usage measures (Microsoft, BLS exposure, Indeed) cover occupations or postings, not what analysts actually do all day, and the tool descriptions come from the vendors. I found no source that measures job losses among data analysts due to AI.\n\nThe status is augmented. AI tools that query, chart and summarize data are built into mainstream products, and a lab test found GPT-4 comparable to junior analysts on narrow tasks, but employment in the nearest BLS code has grown every year through May 2025 and BLS projects 35% more data scientist jobs by 2035, partly because of AI. Confidence is low: there is no official count of data analysts, so a fall in hiring for junior analyst roles inside the proxy codes would not show up in these data.",
+  "sources": [
+    {
+      "title": "BLS Occupational Outlook Handbook: Data Scientists (last modified November 30, 2026)",
+      "url": "https://www.bls.gov/ooh/math/data-scientists.htm"
+    },
+    {
+      "title": "BLS Occupational Outlook Handbook: Operations Research Analysts (last modified October 29, 2026)",
+      "url": "https://www.bls.gov/ooh/math/operations-research-analysts.htm"
+    },
+    {
+      "title": "BLS Occupational Outlook Handbook: Market Research Analysts (last modified August 27, 2026)",
+      "url": "https://www.bls.gov/ooh/business-and-financial/market-research-analysts.htm"
+    },
+    {
+      "title": "O*NET OnLine: occupation search for \"data analyst\" (read December 7, 2026)",
+      "url": "https://www.onetonline.org/find/quick?s=data+analyst"
+    },
+    {
+      "title": "O*NET OnLine: 15-2051.00 Data Scientists",
+      "url": "https://www.onetonline.org/link/summary/15-2051.00"
+    },
+    {
+      "title": "O*NET OnLine: 15-2051.01 Business Intelligence Analysts",
+      "url": "https://www.onetonline.org/link/summary/15-2051.01"
+    },
+    {
+      "title": "O*NET OnLine: 15-2031.00 Operations Research Analysts",
+      "url": "https://www.onetonline.org/link/summary/15-2031.00"
+    },
+    {
+      "title": "O*NET OnLine: 13-1161.00 Market Research Analysts and Marketing Specialists",
+      "url": "https://www.onetonline.org/link/summary/13-1161.00"
+    },
+    {
+      "title": "BLS The Economics Daily: Artificial intelligence, information technology, and employment, 2024-34 (July 16, 2026)",
+      "url": "https://www.bls.gov/opub/ted/2026/artificial-intelligence-information-technology-and-employment-2024-34.htm"
+    },
+    {
+      "title": "BLS Employment Projections: AI exposure categories (methodology and limitations)",
+      "url": "https://www.bls.gov/emp/publications/ai-exposure-categories.htm"
+    },
+    {
+      "title": "BLS Employment Projections: AI exposure categories and 2025-35 employment projections, supplemental table (XLSX, file dated November 24, 2026)",
+      "url": "https://www.bls.gov/emp/ind-occ-matrix/ai-exposure-categories.xlsx"
+    },
+    {
+      "title": "BLS OEWS: 15-2051 Data Scientists (May 2021)",
+      "url": "https://www.bls.gov/oes/2021/may/oes152051.htm"
+    },
+    {
+      "title": "BLS OEWS: 15-2051 Data Scientists (May 2022)",
+      "url": "https://www.bls.gov/oes/2022/may/oes152051.htm"
+    },
+    {
+      "title": "BLS OEWS: 15-2051 Data Scientists (May 2023)",
+      "url": "https://www.bls.gov/oes/2023/may/oes152051.htm"
+    },
+    {
+      "title": "BLS: Occupational Employment and Wages, May 2024 (news release, April 2, 2025)",
+      "url": "https://www.bls.gov/news.release/archives/ocwage_04022025.htm"
+    },
+    {
+      "title": "BLS: Occupational Employment and Wages, May 2025 news release, Table 1 (May 15, 2026)",
+      "url": "https://www.bls.gov/news.release/archives/ocwage_05152026.htm"
+    },
+    {
+      "title": "BLS Public Data API: OEWS national employment, Data Scientists 15-2051 (May 2025)",
+      "url": "https://api.bls.gov/publicAPI/v2/timeseries/data/OEUN000000000000015205101"
+    },
+    {
+      "title": "BLS OEWS: 15-2098 Data Scientists and Mathematical Science Occupations, All Other (May 2020)",
+      "url": "https://www.bls.gov/oes/2020/may/oes152098.htm"
+    },
+    {
+      "title": "BLS: OEWS frequently asked questions",
+      "url": "https://www.bls.gov/oes/oes_ques.htm"
+    },
+    {
+      "title": "arXiv: Working with AI: Measuring the Applicability of Generative AI to Occupations (Tomlinson, Jaffe, Wang, Counts and Suri, Microsoft Research, v4, September 9, 2025)",
+      "url": "https://arxiv.org/abs/2507.07935"
+    },
+    {
+      "title": "Indeed Hiring Lab: January 2026 US Labor Market Update: Jobs Mentioning AI Are Growing Amid Broader Hiring Weakness (January 22, 2026)",
+      "url": "https://www.hiringlab.org/2026/01/22/january-labor-market-update-jobs-mentioning-ai-are-growing-amid-broader-hiring-weakness"
+    },
+    {
+      "title": "Microsoft Learn: Overview of Copilot for Power BI",
+      "url": "https://learn.microsoft.com/en-us/power-bi/create-reports/copilot-introduction"
+    },
+    {
+      "title": "OpenAI Help Center: Data analysis with ChatGPT",
+      "url": "https://help.openai.com/en/articles/8437071-data-analysis-with-chatgpt"
+    },
+    {
+      "title": "arXiv: Is GPT-4 a Good Data Analyst? (Cheng, Li and Bing, v2, October 23, 2023)",
+      "url": "https://arxiv.org/abs/2305.15038"
+    }
+  ],
+  "related": [
+    "data-entry-clerk",
+    "accountant",
+    "cybersecurity-analyst",
+    "software-engineer"
+  ]
+}

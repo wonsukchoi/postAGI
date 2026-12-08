@@ -1,0 +1,100 @@
+{
+  "slug": "therapist",
+  "title": "Therapist (mental health counselor)",
+  "sector": "Health",
+  "status": "not-yet",
+  "confidence": "medium",
+  "tasksAutomatedPct": null,
+  "yearReplaced": null,
+  "updatedAt": "2026-12-07",
+  "draft": false,
+  "summary": "US mental health counselor jobs rose from about 284,000 in 2019 to 492,000 in 2025. Illinois bans AI therapy, and psychologists use AI mostly for paperwork. No source shows AI replacing therapists.",
+  "metaDescription": "Has AI replaced therapists? US counselor jobs rose about 73% from 2019 to 2025. Illinois bans AI therapy; psychologists use AI mostly for paperwork.",
+  "aiTools": [
+    {
+      "name": "Therabot",
+      "description": "Generative AI therapy chatbot built in a Dartmouth research lab. In what Dartmouth calls the first-ever clinical trial of a generative AI-powered therapy chatbot (NEJM AI, March 27, 2025), users with depression reported a 51% average reduction in symptoms. The study's first author said no generative AI agent is ready to operate fully autonomously in mental health.",
+      "url": "https://tto.dartmouth.edu/news/2025/03/first-therapy-chatbot-trial-yields-mental-health-benefits"
+    },
+    {
+      "name": "Woebot",
+      "description": "Consumer therapy chatbot with pre-scripted responses, used by roughly 1.5 million people. STAT reported on July 2, 2025 that its maker had shut it down that week; the founder said the shutdown was largely due to the cost and challenge of meeting FDA requirements for marketing authorization.",
+      "url": "https://www.statnews.com/2025/07/02/woebot-mental-health-chatbot-shuts-down-founder-says-ai-moving-faster-than-regulators/"
+    }
+  ],
+  "tasks": [
+    {
+      "task": "Writing emails, notes and summaries (US psychologists who use AI, 2025 survey)",
+      "status": "augmented",
+      "sourceUrl": "https://www.eurekalert.org/news-releases/1109019"
+    },
+    {
+      "task": "Chatbot support for clients, set up by the psychologist (5% of AI users, 2025 survey)",
+      "status": "not-yet",
+      "sourceUrl": "https://www.eurekalert.org/news-releases/1109019"
+    },
+    {
+      "task": "Talk therapy for depression and anxiety (one randomized trial, 2025)",
+      "status": "not-yet",
+      "tool": "Therabot",
+      "sourceUrl": "https://tto.dartmouth.edu/news/2025/03/first-therapy-chatbot-trial-yields-mental-health-benefits"
+    },
+    {
+      "task": "Therapy and therapeutic decision-making in Illinois (AI barred by law since August 2025)",
+      "status": "not-yet",
+      "sourceUrl": "https://idfpr.illinois.gov/news/2025/gov-pritzker-signs-state-leg-prohibiting-ai-therapy-in-il.html"
+    }
+  ],
+  "evidence": "Short answer: no. Therapist jobs in the US have grown fast, not shrunk, and BLS expects that growth to continue. AI is spreading among therapists mainly as help with paperwork, and the main US state law on the subject bars AI from doing therapy. Many young people do ask AI chatbots for mental health advice, and one randomized trial found a therapy chatbot helped people with depression, but no source I found shows AI taking over therapists' work or reducing their numbers. The paragraphs below give the numbers, their sources and their limits.\n\nThis page covers mental health therapists in the two BLS occupations closest to that job: substance abuse, behavioral disorder, and mental health counselors (BLS code 21-1018), and marriage and family therapists (21-1013). Psychologists are a separate BLS occupation; they appear below only because the best survey of AI use in therapy practice is of psychologists.\n\nEmployment comes from the BLS Occupational Employment and Wage Statistics (OEWS) survey, national estimates for May of each year. Substance abuse, behavioral disorder, and mental health counselors held 283,540 jobs in 2019, 397,880 in 2023 and 491,930 in 2025, about 73% more in 2025 than in 2019. Marriage and family therapists held 66,740 jobs in 2025. Caveats: OEWS does not cover the self-employed, and BLS says it \"does not encourage the use of OEWS data for time-series analysis.\" The BLS Occupational Outlook Handbook, which uses a different count, gives 533,400 counselor jobs in 2025 and projects 18% growth from 2025 to 2035, with about 50,500 openings a year; it expects growth as people continue to seek treatment for addiction and mental health issues. For marriage and family therapists it gives 76,300 jobs in 2025 and projects 14% growth, much faster than the average for all occupations, due to the increasing use of integrated care. Neither Handbook page mentions AI, chatbots or automation.\n\nTherapists are adopting AI, mostly for support work. The American Psychological Association's 2025 Practitioner Pulse Survey (1,742 psychologists, September 2025, released December 9, 2025) found that 56% had used AI tools to assist with their work at least once in the past 12 months, up from 29% in 2024, and 29% used AI at least monthly, up from 11%. The most common uses among AI users were writing emails and other materials (52%), generating content (33%), summarizing clinical notes or articles (32%) and note-taking (22%). Only 8% used it to assist with clinical diagnosis, and 5% for chatbot assistance for patients or clients. 38% worried that AI may make some or all of their job duties obsolete. That is a worry, not a measured job loss. The same release says 46% of psychologists have no openings for new patients. The survey covers psychologists, not counselors or marriage and family therapists, and I found no comparable survey for those two groups.\n\nThe strongest evidence that AI can do part of the core work comes from one trial. Dartmouth researchers reported in NEJM AI (March 27, 2025) what Dartmouth calls the first-ever clinical trial of a generative AI-powered therapy chatbot, Therabot. The trial covered 106 people across the US with major depressive disorder or generalized anxiety disorder, or at risk for eating disorders; users had four weeks of unlimited access and reported a 51% average reduction in depressive symptoms and a 31% reduction in anxiety symptoms. The senior author, Nicholas Jacobson, said the improvements were comparable to what is reported for traditional outpatient therapy, but also: \"There is no replacement for in-person care, but there are nowhere near enough providers to go around.\" The first author, Michael Heinz, said \"no generative AI agent is ready to operate fully autonomously in mental health.\" This is one study with a short follow-up, and Dartmouth's release does not say Therabot is available to the public.\n\nOutside therapy, people do use general AI chatbots for mental health advice. A national survey in JAMA Network Open (November 7, 2025) of 1,058 US adolescents and young adults aged 12 to 21, fielded in February and March 2025, found that 13.1% had used generative AI for mental health advice, 22.2% among those aged 18 to 21. Of those users, 92.7% found the advice somewhat or very helpful and 65.5% sought it monthly or more often. The authors note a modest sample, possible response biases, and no information on the AI tools used or the kind of advice sought. The survey does not show whether these young people would otherwise have seen a therapist, so it does not measure lost therapist work.\n\nRegulation and the market have pushed back on AI therapy. Illinois signed the Wellness and Oversight for Psychological Resources Act into law in August 2025. The state's licensing agency, IDFPR, says it \"prohibits anyone from using AI to provide mental health and therapeutic decision-making,\" while allowing the use of AI for administrative and supplementary support services for licensed behavioral health professionals. STAT reported on July 2, 2025 that Woebot Health had shut down its core product, a therapy chatbot used by roughly 1.5 million people, that week. STAT says the bot's responses were pre-scripted, and its founder said the shutdown was \"largely attributable to the cost and challenge of fulfilling the Food and Drug Administration's requirements for marketing authorization.\"\n\nLimits: OEWS is a survey estimate that BLS does not recommend for time series, and it leaves out self-employed therapists, a group no source I read sizes. The adoption survey covers psychologists only. The one strong trial is small and short, and the youth survey measures use, not effects on therapists. I could not read the APA's own report pages, so the survey figures come from APA's news release as posted on EurekAlert. I found no source that ties any change in therapist headcount to AI.\n\nThe status is not yet because therapy itself is still done by licensed people, therapists use AI mainly for emails, notes and summaries, only 5% of AI-using psychologists use chatbot assistance for clients, and employment has grown fast. Augmented is arguable from the psychologist survey, but that survey is about psychologists and paperwork, so the weaker status wins. Confidence is medium: BLS, the APA survey and the Illinois law point the same way, but no source measures AI use among counselors or marriage and family therapists, and consumer chatbot use outside therapy is not measured against therapist demand.",
+  "sources": [
+    {
+      "title": "BLS Occupational Outlook Handbook: Substance Abuse, Behavioral Disorder, and Mental Health Counselors (current edition, last modified October 29, 2026)",
+      "url": "https://www.bls.gov/ooh/community-and-social-service/substance-abuse-behavioral-disorder-and-mental-health-counselors.htm"
+    },
+    {
+      "title": "BLS Occupational Outlook Handbook: Marriage and Family Therapists (current edition, last modified August 27, 2026)",
+      "url": "https://www.bls.gov/ooh/community-and-social-service/marriage-and-family-therapists.htm"
+    },
+    {
+      "title": "BLS: Occupational Employment and Wages, May 2025 news release, Table 1 (May 15, 2026)",
+      "url": "https://www.bls.gov/news.release/archives/ocwage_05152026.htm"
+    },
+    {
+      "title": "BLS OEWS: 21-1018 Substance Abuse, Behavioral Disorder, and Mental Health Counselors (May 2023)",
+      "url": "https://www.bls.gov/oes/2023/may/oes211018.htm"
+    },
+    {
+      "title": "BLS OEWS: 21-1018 Substance Abuse, Behavioral Disorder, and Mental Health Counselors (May 2019)",
+      "url": "https://www.bls.gov/oes/2019/may/oes211018.htm"
+    },
+    {
+      "title": "BLS: Occupational Employment and Wage Statistics frequently asked questions",
+      "url": "https://www.bls.gov/oes/oes_ques.htm"
+    },
+    {
+      "title": "EurekAlert (American Psychological Association news release): 2025 Practitioner Pulse Survey on psychologists' AI use (December 9, 2025)",
+      "url": "https://www.eurekalert.org/news-releases/1109019"
+    },
+    {
+      "title": "Dartmouth: First Therapy Chatbot Trial Yields Mental Health Benefits (March 27, 2025)",
+      "url": "https://tto.dartmouth.edu/news/2025/03/first-therapy-chatbot-trial-yields-mental-health-benefits"
+    },
+    {
+      "title": "JAMA Network Open: Use of Generative AI for Mental Health Advice Among US Adolescents and Young Adults (McBain et al., November 7, 2025)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12595529"
+    },
+    {
+      "title": "Illinois IDFPR: Gov. Pritzker signs state legislation prohibiting AI therapy in Illinois (August 4, 2025)",
+      "url": "https://idfpr.illinois.gov/news/2025/gov-pritzker-signs-state-leg-prohibiting-ai-therapy-in-il.html"
+    },
+    {
+      "title": "STAT: Woebot mental health chatbot shuts down; founder says AI is moving faster than regulators (July 2, 2025)",
+      "url": "https://www.statnews.com/2025/07/02/woebot-mental-health-chatbot-shuts-down-founder-says-ai-moving-faster-than-regulators/"
+    }
+  ],
+  "related": [
+    "physician",
+    "registered-nurse",
+    "pharmacist"
+  ]
+}

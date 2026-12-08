@@ -2,7 +2,8 @@
 
 import Link from "next/link";
 import { useMemo, useState } from "react";
-import { STATUSES, STATUS_LABEL, type Occupation, type Status } from "@/lib/schema";
+import { STATUSES, STATUS_LABEL, type Status } from "@/lib/schema";
+import type { OccupationRow } from "@/lib/occupation-row";
 import { StatusBadge } from "./StatusBadge";
 
 type Sort = "replaced" | "updated" | "name";
@@ -42,7 +43,7 @@ function Chevron({ className }: { className: string }) {
   );
 }
 
-export function OccupationList({ occupations }: { occupations: Occupation[] }) {
+export function OccupationList({ occupations }: { occupations: OccupationRow[] }) {
   const [query, setQuery] = useState("");
   const [status, setStatus] = useState<Status | "any">("any");
   const [sector, setSector] = useState("any");
@@ -83,7 +84,7 @@ export function OccupationList({ occupations }: { occupations: Occupation[] }) {
 
   return (
     <div className="relative flex flex-col gap-5">
-      <div className="flex h-[52px] items-center gap-3 rounded-xl bg-neutral-100 px-4">
+      <div className="flex min-h-[52px] flex-wrap items-center gap-x-3 rounded-xl bg-neutral-100 px-4 sm:h-[52px] sm:flex-nowrap">
         <label htmlFor="q" className="sr-only">
           Search occupations
         </label>
@@ -93,12 +94,12 @@ export function OccupationList({ occupations }: { occupations: Occupation[] }) {
           value={query}
           onChange={(e) => setQuery(e.target.value)}
           placeholder="Search occupations"
-          className="min-w-0 flex-1 bg-transparent text-base outline-none"
+          className="min-w-0 basis-full bg-transparent py-3 text-base outline-none sm:flex-1 sm:basis-auto sm:py-0"
         />
         <label htmlFor="sort" className="sr-only">
           Sort by
         </label>
-        <div className="relative">
+        <div className="relative mb-2 ml-auto sm:mb-0 sm:ml-0">
           <select
             id="sort"
             value={sort}
@@ -191,8 +192,8 @@ export function OccupationList({ occupations }: { occupations: Occupation[] }) {
                       ? "tasks automated: unknown"
                       : `${o.tasksAutomatedPct}% of tasks`}
                   </span>
-                  <span>{plural(o.aiTools.length, "AI tool")}</span>
-                  <span>{plural(o.sources.length, "source")}</span>
+                  <span>{plural(o.aiToolCount, "AI tool")}</span>
+                  <span>{plural(o.sourceCount, "source")}</span>
                   <span className="rounded bg-neutral-100 px-2 py-0.5">{o.sector}</span>
                   {o.draft && (
                     <span className="rounded border border-neutral-400 px-2 py-0.5">Draft</span>
