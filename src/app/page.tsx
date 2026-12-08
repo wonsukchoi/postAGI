@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { getOccupations } from "@/lib/occupations";
+import { getOccupations, groupByStatus } from "@/lib/occupations";
 import { STATUSES, STATUS_LABEL } from "@/lib/schema";
 import { JsonLd } from "@/components/JsonLd";
 import { StatusBadge } from "@/components/StatusBadge";
@@ -17,6 +17,7 @@ export default function Home() {
   const list = getOccupations();
   const tools = new Set(list.flatMap((o) => o.aiTools.map((t) => t.name)));
   const sources = list.reduce((n, o) => n + o.sources.length, 0);
+  const byStatus = groupByStatus(list);
 
   const stats = [
     { value: list.length, label: "occupations tracked" },
@@ -65,13 +66,23 @@ export default function Home() {
 
       <div className="mt-8 flex flex-col gap-4">
         <div className="text-[15px] text-neutral-600">
-          Status levels used on every page
+          Occupations at each status level
         </div>
-        <div className="flex flex-wrap gap-2.5">
+        <ul className="flex flex-wrap gap-x-5">
           {STATUSES.map((s) => (
-            <StatusBadge key={s} status={s} />
+            <li key={s}>
+              <Link
+                href={`/what-jobs-has-ai-replaced#${s}`}
+                className="group inline-flex min-h-11 items-center gap-2"
+              >
+                <StatusBadge status={s} />
+                <span className="text-[15px] underline-offset-4 group-hover:underline">
+                  {byStatus[s].length}
+                </span>
+              </Link>
+            </li>
           ))}
-        </div>
+        </ul>
         <p className="text-[15px] leading-normal text-neutral-600">
           What each level means is on the{" "}
           <Link href="/methodology" className="underline">
