@@ -13,6 +13,9 @@ export function Footer() {
         <Link href="/methodology" className={linkClass}>
           Methodology
         </Link>
+        <Link href="/privacy" className={linkClass}>
+          Privacy
+        </Link>
         <a
           href={REPO_URL}
           data-umami-event="click-github-footer"
