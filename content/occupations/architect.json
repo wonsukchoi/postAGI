@@ -1,0 +1,108 @@
+{
+  "slug": "architect",
+  "title": "Architect",
+  "sector": "Design",
+  "status": "augmented",
+  "confidence": "low",
+  "tasksAutomatedPct": null,
+  "yearReplaced": null,
+  "updatedAt": "2026-12-09",
+  "draft": false,
+  "summary": "BLS counts 124,600 US architect jobs in 2025 and projects 4% growth to 2035. 74% of firms say they use AI day to day, mostly for writing and early design; jobs dipped as billings fell.",
+  "metaDescription": "Will AI replace architects? BLS projects 4% job growth to 2035. Three in four US firms use AI, mostly for writing and early design, not to cut staff.",
+  "aiTools": [
+    {
+      "name": "TestFit",
+      "description": "Site feasibility software for developers and architects. TestFit says users can start from an AI-generated plan and promises site planning 4x faster with generative design. Vendor claim; no usage or job figures.",
+      "url": "https://www.testfit.io/"
+    },
+    {
+      "name": "Finch",
+      "description": "Building design software. Finch says it can generate buildable floor plans grounded in a firm's standards and local codes, and that AI agents take on repetitive work so the team can focus on design decisions. Vendor claim; no usage or job figures.",
+      "url": "https://www.finch3d.com/"
+    }
+  ],
+  "tasks": [
+    {
+      "task": "Drafting proposals, meeting minutes and other written communication (chatbots were the most-used AI tool in AIA's 2025 study)",
+      "status": "augmented",
+      "sourceUrl": "https://www.aia.org/aia-architect/article/architects-are-excited-about-potential-ai-concerns-abound"
+    },
+    {
+      "task": "Generating concept images early in design (most common among architects under 35)",
+      "status": "augmented",
+      "sourceUrl": "https://www.aia.org/aia-architect/article/architects-are-excited-about-potential-ai-concerns-abound"
+    },
+    {
+      "task": "Laying out early site plans and test fits from a brief",
+      "status": "augmented",
+      "tool": "TestFit",
+      "sourceUrl": "https://www.testfit.io/"
+    },
+    {
+      "task": "Designing buildings, coordinating construction documents and working with clients",
+      "status": "not-yet",
+      "sourceUrl": "https://www.bls.gov/ooh/architecture-and-engineering/architects.htm"
+    }
+  ],
+  "evidence": "Short answer: not so far. Most US architecture firms now use AI in some form, mainly for writing, research and early design images, but architects still do the design, technical and client work, and BLS projects modest growth. Wage and salary employment dipped between 2023 and 2025 while firm billings were falling, and I found no source that ties that dip to AI. The paragraphs below give the numbers, their sources and their limits.\n\nThis page covers the BLS occupation Architects, Except Landscape and Naval (code 17-1011). Landscape architects and naval architects are separate codes and are not counted here.\n\nBLS projects modest growth and expects AI to make the work more efficient, not to cut jobs. The Occupational Outlook Handbook (last modified November 30, 2026) counts 124,600 architect jobs in 2025 and projects 4% growth from 2025 to 2035, \"about as fast as the average for all occupations\", with about 6,900 openings a year, many to replace workers who move to other occupations. Median pay in May 2025 was $99,280. BLS writes that \"Architectural design work is becoming more efficient due to improved building information modeling (BIM) software\", along with the integration of \"Super Intelligence or SI (also known as artificial intelligence or AI)\", and that these productivity gains let architects take a larger part in the full building process. It still expects architects to be needed for plans and designs, particularly sustainable design. About 14% of architects are self-employed.\n\nBLS rates architects as highly exposed to AI, which is not the same as losing jobs to it. A supplemental table published with the 2025-2035 projections puts architects in the second-highest of four categories, \"High\" relative SI exposure, and in the same table projects 4.3% growth to 129,900 jobs. BLS says \"Exposure does not imply job loss, productivity gains, automation probability, or wage effects\" and \"The exposure categories do not distinguish between SI impacts from automation versus augmentation.\"\n\nWage and salary employment rose to 2023 and fell back by 2025. The BLS Occupational Employment and Wage Statistics (OEWS) survey counted 105,850 architects in May 2019, 111,170 in May 2023 and 106,770 in May 2025, about 4% fewer in 2025 than in 2023 and about 1% more than in 2019. The dip came while firm revenue was weak: the AIA/Deltek Architecture Billings Index stood at 47.2 in August 2026 (below 50 means more firms report falling billings), and the American Institute of Architects (AIA) wrote that \"Architecture firm billings continued to decline in August.\" The same report said architectural services employment added 700 positions in July 2026. OEWS does not cover the self-employed, and BLS \"does not encourage the use of OEWS data for time-series analysis.\"\n\nAI use at firms has spread quickly, but surveys of individual architects found little regular use as recently as early 2025. AIA's firm survey report, The Business of Architecture 2026 (press release November 9, 2026; data from nearly 900 firms), found that \"74% reported using artificial intelligence in day-to-day operations\" in 2025, and that firms generated an average of $152,000 in net billings per employee. AIA's September 2026 billings report said 48% of responding firm leaders described their firm as actively engaging with AI, and only 7% had a formal AI training program. An earlier AIA study with Deltek and ConstructConnect (AIA Architect, March 3, 2025) described as a \"statistically valid survey of architectural professionals\" found that 6% of respondents used AI regularly and 53% were experimenting with it, and that 8% of firm leaders had integrated AI into their practice and 20% were implementing it. The tools used were mostly low-risk: chatbots (79%), grammar and text analytics (45%) and transcription or meeting assistants (25%), for proposals, meeting minutes and communications, while image generators were used for concept development, most by architects under 35. The article does not state the sample size or say what base those tool shares use. Respondents' biggest concerns were inaccuracy and unintended consequences (94% each).\n\nIn the UK, the Royal Institute of British Architects (RIBA) reported on June 27, 2025 that 59% of practices used AI, up from 41% in 2024, and that only 18% of practices expected AI to lead to job losses, while 35% were concerned AI would threaten the profession. The release does not give the sample size.\n\nSoftware vendors now sell AI that drafts early site plans and floor plans. TestFit says users can start \"from an AI-generated plan\" and promises site planning \"4x faster with generative design\". Finch says it can \"Generate buildable floor plans grounded in your firm's standards and local codes\". These are vendor claims; I found no independent measure of how widely such tools are used or how much time they save.\n\nLimits: the AI-use figures come from AIA and RIBA, the architects' professional bodies, and measure whether firms or people use AI at all, not how much work it does. The 74% firm figure and the 6% individual figure measure different things and come from surveys a year and a half apart. OEWS leaves out the self-employed and is not meant for time series, and its 2025 figure predates most of the firm AI adoption the AIA reports. I found no study that measures AI's effect on architect headcount or on hours per project, and no source that separates any effect of AI from the fall in firm billings.\n\nThe status is augmented. Three in four firms report using AI in day-to-day operations, and BLS itself expects AI and BIM to make design work more efficient, while architects still carry the design, code compliance, coordination and client work, and BLS projects 4% growth. Not yet is arguable, since the 2025 AIA study found only 6% of professionals using AI regularly and most use is writing and meeting notes rather than design; augmented wins because the newer firm data show AI in common use. Confidence is low: the AI-use evidence comes from professional bodies' surveys whose methods are only partly published, the 2023-2025 dip in employment is unexplained, and no independent source measures AI's effect on the occupation.",
+  "sources": [
+    {
+      "title": "BLS Occupational Outlook Handbook: Architects (last modified November 30, 2026)",
+      "url": "https://www.bls.gov/ooh/architecture-and-engineering/architects.htm"
+    },
+    {
+      "title": "BLS Employment Projections: SI exposure categories and 2025-35 employment projections, supplemental table (XLSX)",
+      "url": "https://www.bls.gov/emp/ind-occ-matrix/ai-exposure-categories.xlsx"
+    },
+    {
+      "title": "BLS Employment Projections: AI exposure categories (methodology and limitations, last modified November 30, 2026)",
+      "url": "https://www.bls.gov/emp/publications/ai-exposure-categories.htm"
+    },
+    {
+      "title": "BLS OEWS: 17-1011 Architects, Except Landscape and Naval (May 2019)",
+      "url": "https://www.bls.gov/oes/2019/may/oes171011.htm"
+    },
+    {
+      "title": "BLS OEWS: 17-1011 Architects, Except Landscape and Naval (May 2023)",
+      "url": "https://www.bls.gov/oes/2023/may/oes171011.htm"
+    },
+    {
+      "title": "BLS Public Data API: OEWS national employment, Architects 17-1011 (May 2025)",
+      "url": "https://api.bls.gov/publicAPI/v2/timeseries/data/OEUN000000000000017101101"
+    },
+    {
+      "title": "BLS: OEWS frequently asked questions (read December 9, 2026)",
+      "url": "https://www.bls.gov/oes/oes_ques.htm"
+    },
+    {
+      "title": "American Institute of Architects: New AIA Firm Survey Report reveals trends shaping the business of architecture (November 9, 2026, professional body)",
+      "url": "https://www.aia.org/about-aia/press/new-aia-firm-survey-report-reveals-trends-shaping-business-architecture"
+    },
+    {
+      "title": "American Institute of Architects: ABI August 2026: Architecture firm billings continue to decline (September 23, 2026, professional body)",
+      "url": "https://www.aia.org/resource-center/abi-august-2026-architecture-firm-billings-continue-decline"
+    },
+    {
+      "title": "AIA Architect: Architects are excited about the potential of AI, but concerns abound (Michele Russo, March 3, 2025, professional body)",
+      "url": "https://www.aia.org/aia-architect/article/architects-are-excited-about-potential-ai-concerns-abound"
+    },
+    {
+      "title": "Royal Institute of British Architects: Second RIBA AI Report shows surge in usage among UK architects (June 27, 2025, professional body)",
+      "url": "https://www.riba.org/knowledge-and-resources/knowledge-landing-page/second-riba-ai-report-shows-surge-in-usage-among-uk-architects"
+    },
+    {
+      "title": "TestFit: Real Estate Feasibility Platform (vendor website)",
+      "url": "https://www.testfit.io/"
+    },
+    {
+      "title": "Finch (vendor website)",
+      "url": "https://www.finch3d.com/"
+    }
+  ],
+  "related": [
+    "graphic-designer",
+    "illustrator",
+    "electrician"
+  ]
+}
