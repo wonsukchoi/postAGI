@@ -1,0 +1,84 @@
+{
+  "slug": "actuary",
+  "title": "Actuary",
+  "sector": "Finance",
+  "status": "augmented",
+  "confidence": "medium",
+  "tasksAutomatedPct": null,
+  "yearReplaced": null,
+  "updatedAt": "2026-12-09",
+  "draft": false,
+  "summary": "US actuary jobs grew about 20% from 2019 to 2025 and BLS projects 9% growth to 2035. In a 2026 SOA survey, about 9 in 10 actuaries used AI, mostly for code, research and writing.",
+  "metaDescription": "Will AI replace actuaries? BLS projects 9% job growth to 2035. About 9 in 10 surveyed actuaries use AI, mainly to save time on code, research and writing.",
+  "aiTools": [
+    {
+      "name": "Microsoft Copilot",
+      "description": "AI assistant built into Microsoft's office software. In the Society of Actuaries' Spring 2026 survey, 67.5% of actuaries with employer-provided AI named it, the most common enterprise tool. Professional-body survey, self-selected; no figures on jobs.",
+      "url": "https://www.soa.org/globalassets/assets/files/resources/research-report/2026/soa-member-ai-survey/2026-10-ai-semi-annual-survey.pdf"
+    },
+    {
+      "name": "ChatGPT (OpenAI)",
+      "description": "General-purpose AI chatbot. In the same survey, 32.3% of actuaries with employer-provided AI named ChatGPT/OpenAI, second to Microsoft Copilot. Professional-body survey, self-selected; no figures on jobs.",
+      "url": "https://www.soa.org/globalassets/assets/files/resources/research-report/2026/soa-member-ai-survey/2026-10-ai-semi-annual-survey.pdf"
+    }
+  ],
+  "tasks": [
+    {
+      "task": "Generating code (65% of AI users with 10 or fewer years of experience, SOA 2026)",
+      "status": "augmented",
+      "sourceUrl": "https://www.soa.org/globalassets/assets/files/resources/research-report/2026/soa-member-ai-survey/2026-10-ai-semi-annual-survey.pdf"
+    },
+    {
+      "task": "Research, information retrieval and writing or interpreting documents",
+      "status": "augmented",
+      "tool": "Microsoft Copilot",
+      "sourceUrl": "https://www.soa.org/globalassets/assets/files/resources/research-report/2026/soa-member-ai-survey/2026-10-ai-semi-annual-survey.pdf"
+    },
+    {
+      "task": "Developing, pricing and evaluating insurance products",
+      "status": "not-yet",
+      "sourceUrl": "https://www.bls.gov/ooh/math/actuaries.htm"
+    }
+  ],
+  "evidence": "Short answer: not so far. Most actuaries now use AI tools, mainly to save time on code, research and writing, but actuarial jobs have grown and BLS projects much faster growth than average. I found no source that shows AI reducing the number of actuaries. The paragraphs below give the numbers, their sources and their limits.\n\nThis page covers the BLS occupation Actuaries (code 15-2011), who, in BLS's words, \"use mathematics, statistics, and financial theory to analyze the economic costs of risk and uncertainty.\" BLS says 78% work in finance and insurance.\n\nBLS projects strong growth. The Occupational Outlook Handbook (last modified August 27, 2026) counts 31,200 actuary jobs in 2025 and projects 9% growth to 2035, \"much faster than average\", with about 1,500 openings a year. Median pay in May 2025 was $130,000. It says actuaries will be needed to develop, price and evaluate insurance products, to help companies manage their own risk (enterprise risk management), and to \"analyze the large amount of information, such as medical or property data,\" that insurers collect. The page does not mention AI or automation.\n\nBLS rates actuaries in the top category of AI exposure, which is not the same as losing jobs to it. A supplemental table published with the 2025-2035 projections puts actuaries in the highest of four categories, \"Very high\" relative SI exposure (BLS's term for AI), and in the same table projects 9.2% growth, from 31,200 to 34,100 jobs. BLS says \"Exposure does not imply job loss, productivity gains, automation probability, or wage effects\" and \"The exposure categories do not distinguish between SI impacts from automation versus augmentation.\"\n\nWage and salary employment has grown. The BLS Occupational Employment and Wage Statistics (OEWS) survey counted 22,260 actuaries in May 2019 (relative standard error 3.8%), 25,470 in May 2023 and 26,670 in May 2025, about 20% more in 2025 than in 2019 and about 5% more than in 2023. OEWS does not cover the self-employed, and BLS \"does not encourage the use of OEWS data for time-series analysis.\"\n\nAI use among actuaries rose sharply in a year. The Society of Actuaries (SOA) Research Institute's Spring 2026 AI survey (published October 2026; 964 actuaries; distributed to SOA members worldwide, about 85% practicing in North America) compared its results with a first wave in 2025. The share reporting no AI use fell from 27% to 9% among actuaries with 10 or fewer years of experience and from 18% to 10% among those with more than 10 years. Most still spent less than five hours a week using or learning about AI (58% in both groups). Among those using AI, code generation rose from 48% to 65% for the less experienced group and from 29% to 35% for the more experienced, and research and information retrieval (54% and 64%) and writing and interpreting documents (49% and 60%) were also common. About four in five users reported time savings. About 60% used enterprise AI models provided by their employer; among them, 67.5% named Microsoft Copilot, 32.3% ChatGPT/OpenAI and 16.2% Claude/Anthropic. The report does not give a response rate, and respondents chose to take part.\n\nActuaries see AI as a support tool, with some worry about junior roles. In open-ended answers to the SOA survey, respondents said AI should remain \"a decision-support tool rather than a replacement for actuarial judgement\", and several noted that routine analytical tasks traditionally used to develop actuarial judgement may increasingly be automated, potentially affecting future talent development. The report says possible loss of employment opportunities was raised by relatively few respondents.\n\nLimits: the AI-use figures come from one survey by the actuaries' professional body, with self-selected respondents and no published response rate, and they measure whether actuaries use AI, not how much of the work it does. OEWS leaves out the self-employed, is not meant for time series, and stops at May 2025, before most of the rise in AI use the SOA reports. I found no study that measures AI's effect on actuarial headcount or hiring.\n\nThe status is augmented. Nine in ten surveyed actuaries now use AI, mostly to save time on code, research and documents, while actuaries remain responsible for the analysis and its sign-off, wage and salary employment rose about 20% from 2019 to 2025, and BLS projects 9% growth. Confidence is medium: government statistics covering the whole occupation show no fall in jobs, but the evidence on AI use comes from a single professional-body survey, and the employment data predate most of the adoption it reports.",
+  "sources": [
+    {
+      "title": "BLS Occupational Outlook Handbook: Actuaries (last modified August 27, 2026)",
+      "url": "https://www.bls.gov/ooh/math/actuaries.htm"
+    },
+    {
+      "title": "BLS Employment Projections: SI exposure categories and 2025-35 employment projections, supplemental table (XLSX)",
+      "url": "https://www.bls.gov/emp/ind-occ-matrix/ai-exposure-categories.xlsx"
+    },
+    {
+      "title": "BLS Employment Projections: AI exposure categories (methodology and limitations, last modified November 30, 2026)",
+      "url": "https://www.bls.gov/emp/publications/ai-exposure-categories.htm"
+    },
+    {
+      "title": "BLS OEWS: 15-2011 Actuaries (May 2019)",
+      "url": "https://www.bls.gov/oes/2019/may/oes152011.htm"
+    },
+    {
+      "title": "BLS OEWS: 15-2011 Actuaries (May 2023)",
+      "url": "https://www.bls.gov/oes/2023/may/oes152011.htm"
+    },
+    {
+      "title": "BLS Public Data API: OEWS national employment, Actuaries 15-2011 (May 2025)",
+      "url": "https://api.bls.gov/publicAPI/v2/timeseries/data/OEUN000000000000015201101"
+    },
+    {
+      "title": "BLS: OEWS frequently asked questions (read December 9, 2026)",
+      "url": "https://www.bls.gov/oes/oes_ques.htm"
+    },
+    {
+      "title": "Society of Actuaries Research Institute: SOA Member AI Survey, Spring 2026 (Joe Alaimo, October 2026, professional body)",
+      "url": "https://www.soa.org/globalassets/assets/files/resources/research-report/2026/soa-member-ai-survey/2026-10-ai-semi-annual-survey.pdf"
+    }
+  ],
+  "related": [
+    "insurance-underwriter",
+    "accountant",
+    "data-analyst",
+    "financial-advisor"
+  ]
+}
