@@ -84,7 +84,7 @@ export function OccupationList({ occupations }: { occupations: OccupationRow[] }
 
   return (
     <div className="relative flex flex-col gap-5">
-      <div className="flex min-h-[52px] flex-wrap items-center gap-x-3 rounded-xl bg-neutral-100 px-4 sm:h-[52px] sm:flex-nowrap">
+      <div className="flex min-h-[52px] flex-wrap items-center gap-x-3 rounded-xl bg-neutral-100 px-4 has-[#q:focus-visible]:outline-2 has-[#q:focus-visible]:outline-neutral-900 sm:h-[52px] sm:flex-nowrap">
         <label htmlFor="q" className="sr-only">
           Search occupations
         </label>
@@ -129,7 +129,7 @@ export function OccupationList({ occupations }: { occupations: OccupationRow[] }
             role="group"
             aria-label="Status filter"
           >
-            <button type="button" onClick={() => setStatus("any")} className={chip(status === "any")}>
+            <button type="button" onClick={() => setStatus("any")} aria-pressed={status === "any"} className={chip(status === "any")}>
               Any
             </button>
             {STATUSES.map((s) => (
@@ -137,6 +137,7 @@ export function OccupationList({ occupations }: { occupations: OccupationRow[] }
                 key={s}
                 type="button"
                 onClick={() => setStatus(s)}
+                aria-pressed={status === s}
                 className={chip(status === s)}
               >
                 {STATUS_LABEL[s]}
