@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { useMemo, useState } from "react";
+import { useMemo, useRef, useState } from "react";
 import { STATUSES, STATUS_LABEL, type Status } from "@/lib/schema";
 import type { OccupationRow } from "@/lib/occupation-row";
 import { StatusBadge } from "./StatusBadge";
@@ -48,6 +48,15 @@ export function OccupationList({ occupations }: { occupations: OccupationRow[] }
   const [status, setStatus] = useState<Status | "any">("any");
   const [sector, setSector] = useState("any");
   const [sort, setSort] = useState<Sort>("replaced");
+  const searchRef = useRef<HTMLInputElement>(null);
+
+  function clearFilters() {
+    setQuery("");
+    setStatus("any");
+    setSector("any");
+    // The button leaves the page with the empty state, so move focus somewhere useful.
+    searchRef.current?.focus();
+  }
 
   const sectors = useMemo(
     () => [...new Set(occupations.map((o) => o.sector))].sort(),
@@ -84,12 +93,13 @@ export function OccupationList({ occupations }: { occupations: OccupationRow[] }
 
   return (
     <div className="relative flex flex-col gap-5">
-      <div className="flex min-h-[52px] flex-wrap items-center gap-x-3 rounded-xl bg-neutral-100 px-4 sm:h-[52px] sm:flex-nowrap">
+      <div className="flex min-h-[52px] flex-wrap items-center gap-x-3 rounded-xl bg-neutral-100 px-4 has-[#q:focus-visible]:outline-2 has-[#q:focus-visible]:outline-neutral-900 sm:h-[52px] sm:flex-nowrap">
         <label htmlFor="q" className="sr-only">
           Search occupations
         </label>
         <input
           id="q"
+          ref={searchRef}
           type="search"
           value={query}
           onChange={(e) => setQuery(e.target.value)}
@@ -129,7 +139,7 @@ export function OccupationList({ occupations }: { occupations: OccupationRow[] }
             role="group"
             aria-label="Status filter"
           >
-            <button type="button" onClick={() => setStatus("any")} className={chip(status === "any")}>
+            <button type="button" onClick={() => setStatus("any")} aria-pressed={status === "any"} className={chip(status === "any")}>
               Any
             </button>
             {STATUSES.map((s) => (
@@ -137,6 +147,7 @@ export function OccupationList({ occupations }: { occupations: OccupationRow[] }
                 key={s}
                 type="button"
                 onClick={() => setStatus(s)}
+                aria-pressed={status === s}
                 className={chip(status === s)}
               >
                 {STATUS_LABEL[s]}
@@ -168,8 +179,22 @@ export function OccupationList({ occupations }: { occupations: OccupationRow[] }
         </div>
       </aside>
 
+      {/* Always mounted, so screen readers hear the count change. */}
+      <p role="status" className="text-sm text-neutral-600">
+        {rows.length} of {plural(occupations.length, "occupation")}
+      </p>
+
       {rows.length === 0 ? (
-        <p className="py-10 text-center text-neutral-600">No occupations match.</p>
+        <div className="flex flex-col items-center gap-3 py-10">
+          <p className="text-neutral-600">No occupations match.</p>
+          <button
+            type="button"
+            onClick={clearFilters}
+            className="rounded-full border border-neutral-300 px-4 py-2 text-sm hover:bg-neutral-100"
+          >
+            Clear filters
+          </button>
+        </div>
       ) : (
         <ul className="flex flex-col overflow-hidden rounded-xl border border-neutral-200">
           {rows.map((o) => (
@@ -187,11 +212,7 @@ export function OccupationList({ occupations }: { occupations: OccupationRow[] }
                 </div>
                 <p className="text-[15px] leading-normal text-neutral-800">{o.summary}</p>
                 <div className="flex flex-wrap items-center gap-x-4 gap-y-1 text-[13px] text-neutral-600">
-                  <span>
-                    {o.tasksAutomatedPct === null
-                      ? "tasks automated: unknown"
-                      : `${o.tasksAutomatedPct}% of tasks`}
-                  </span>
+                  {o.tasksAutomatedPct !== null && <span>{o.tasksAutomatedPct}% of tasks</span>}
                   <span>{plural(o.aiToolCount, "AI tool")}</span>
                   <span>{plural(o.sourceCount, "source")}</span>
                   <span className="rounded bg-neutral-100 px-2 py-0.5">{o.sector}</span>
