@@ -212,11 +212,7 @@ export function OccupationList({ occupations }: { occupations: OccupationRow[] }
                 </div>
                 <p className="text-[15px] leading-normal text-neutral-800">{o.summary}</p>
                 <div className="flex flex-wrap items-center gap-x-4 gap-y-1 text-[13px] text-neutral-600">
-                  <span>
-                    {o.tasksAutomatedPct === null
-                      ? "tasks automated: unknown"
-                      : `${o.tasksAutomatedPct}% of tasks`}
-                  </span>
+                  {o.tasksAutomatedPct !== null && <span>{o.tasksAutomatedPct}% of tasks</span>}
                   <span>{plural(o.aiToolCount, "AI tool")}</span>
                   <span>{plural(o.sourceCount, "source")}</span>
                   <span className="rounded bg-neutral-100 px-2 py-0.5">{o.sector}</span>
