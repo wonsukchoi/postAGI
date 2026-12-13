@@ -1,0 +1,116 @@
+{
+  "slug": "pilot",
+  "title": "Airline and commercial pilot",
+  "sector": "Transportation",
+  "status": "not-yet",
+  "confidence": "high",
+  "tasksAutomatedPct": null,
+  "yearReplaced": null,
+  "updatedAt": "2026-12-09",
+  "draft": false,
+  "summary": "US airline pilot jobs grew 23% from 2019 to 2025 and BLS projects 7% more pilot jobs by 2035. US airliners must carry two pilots; pilotless planes are only in emergencies and tests.",
+  "metaDescription": "Will AI replace pilots? No: US airliners must carry two pilots, Europe dropped single-pilot cruise on safety grounds, and BLS projects 7% job growth.",
+  "aiTools": [
+    {
+      "name": "Garmin Emergency Autoland",
+      "description": "Emergency system for small aircraft that can land the plane without a pilot. AVweb reports its first real-world activation was on December 20, 2025, when a King Air crew chose to let it land after a pressurization failure. For emergencies only; it does not replace a pilot.",
+      "url": "https://avweb.com/aviation-news/garmin-autoland-activation-crew-decision"
+    },
+    {
+      "name": "Reliable Robotics",
+      "description": "System that keeps a Cessna Caravan's autopilot engaged from taxi to landing, aimed at remotely supervised cargo flights. FAA certification was still pending as of April 2026 (DroneXL). Trade press reports; no figures on jobs.",
+      "url": "https://dronexl.co/2026/04/21/reliable-robotics-160m-nimble-partners-faa-certification/"
+    }
+  ],
+  "tasks": [
+    {
+      "task": "Flying a scheduled airline flight (US rules require a crew of at least two pilots)",
+      "status": "not-yet",
+      "sourceUrl": "https://www.law.cornell.edu/cfr/text/14/121.385"
+    },
+    {
+      "task": "Flying the cruise with one pilot while the other rests (EASA found equal safety could not be shown)",
+      "status": "not-yet",
+      "sourceUrl": "https://www.easa.europa.eu/en/research-projects/extended-minimum-crew-operations-single-pilot-operations-safety-risk-assessment"
+    },
+    {
+      "task": "Landing a small aircraft in an emergency without the pilot",
+      "status": "not-yet",
+      "tool": "Garmin Emergency Autoland",
+      "sourceUrl": "https://avweb.com/aviation-news/garmin-autoland-activation-crew-decision"
+    },
+    {
+      "task": "Flying cargo routes with the pilot on the ground (in certification and testing)",
+      "status": "not-yet",
+      "tool": "Reliable Robotics",
+      "sourceUrl": "https://dronexl.co/2026/04/21/reliable-robotics-160m-nimble-partners-faa-certification/"
+    }
+  ],
+  "evidence": "Short answer: no. AI does not fly airliners, US airlines must by law fly with at least two pilots, Europe's air safety agency has backed away from cutting that to one, and pilot jobs have grown. Older automation, not AI, has already removed one cockpit job: BLS notes that new aircraft do not require flight engineers. The paragraphs below give the numbers, their sources and their limits.\n\nThis page covers two BLS occupations: airline pilots, copilots and flight engineers (code 53-2011), and commercial pilots (53-2012), for whom BLS ties demand mainly to private charter flights. postAGI counts AI broadly, including older machine learning, but the autopilots and autoland systems below are flight-control automation, not chatbots; I describe them because they are the technology that could replace pilots.\n\nBLS projects growth faster than average. The Occupational Outlook Handbook (last modified August 27, 2026) counts 154,900 aircraft pilot and flight engineer jobs in 2025, 104,600 airline and 50,400 commercial, and projects 7% growth to 166,300 in 2035: 8% for airline pilots and 5% for commercial pilots, with about 16,400 openings a year, many to replace pilots who retire. It ties demand to air travel, \"particularly leisure travel\", to freight from e-commerce, and to private charter flights, and notes that \"Federal law requires pilots to retire at age 65.\" Median pay in May 2025 was $232,140 for airline pilots and $123,220 for commercial pilots. On technology, the Handbook says only that flight engineers' tasks have been automated: \"Technology has automated many of these tasks, and new aircraft do not require flight engineers.\" It does not mention AI.\n\nBLS rates pilots as moderately exposed to AI. A supplemental table published with the 2025-2035 projections puts both airline pilots and commercial pilots in the second-lowest of four categories, \"Moderate\" relative SI exposure (BLS's term for AI). BLS says \"Exposure does not imply job loss, productivity gains, automation probability, or wage effects.\"\n\nWage and salary employment has grown. The BLS Occupational Employment and Wage Statistics (OEWS) survey counted 84,520 airline pilots, copilots and flight engineers in May 2019, 93,670 in May 2023 and 103,560 in May 2025, about 23% more in 2025 than in 2019. It counted 37,830 commercial pilots in 2019, 52,750 in 2023 and 47,630 in 2025, about 26% more than in 2019 but about 10% fewer than in 2023. I found no source explaining the 2023-2025 fall for commercial pilots. OEWS does not cover the self-employed, and BLS \"does not encourage the use of OEWS data for time-series analysis.\"\n\nThe law requires two pilots on US airliners. Federal Aviation Administration rules for airlines (14 CFR 121.385) say \"The minimum pilot crew is two pilots\", one designated pilot in command and the other second in command. The European Union Aviation Safety Agency (EASA) studied allowing one pilot at the controls during the cruise. Its research project on the idea (eMCO-SiPO, September 2022 to April 2025) concluded that \"an equivalent level of safety between eMCO and the current two-crew operations cannot be sufficiently demonstrated\", citing pilot incapacitation monitoring, fatigue, sleep inertia and cross-checks, and said EASA's rulemaking will instead focus on advanced flight deck technology for two-pilot operations.\n\nPilotless flight exists only in emergencies and tests. Garmin's Emergency Autoland, introduced in 2019 for small aircraft, can land the plane by itself; AVweb (December 23, 2025) reports that its first real-world activation came on December 20, 2025, when the two pilots of a King Air chose to let it land after a pressurization failure in Colorado. Reliable Robotics is seeking FAA approval for a system that keeps the autopilot engaged from taxi to landing on a Cessna Caravan cargo plane. Aviation Week (July 20, 2023) reported that the FAA approved its certification plan and that the first version would \"still have a licensed pilot in the cockpit\". DroneXL (April 21, 2026) reported that certification was still pending, with the company gathering evidence for an uncrewed Caravan and planning cargo routes from Albuquerque, with first flights expected in summer 2026 under an FAA pilot program. I did not find whether those flights began.\n\nLimits: OEWS leaves out the self-employed, and the commercial pilot series swings between years. Growth in pilot jobs does not by itself show that technology has no effect. I found no study of how much flying time automation saves or of AI use by pilots in flight planning or training. The autonomy reports come from the companies and trade press, not regulators.\n\nThe status is not yet. AI and automation do none of the core work of a pilot without a pilot on board in everyday commercial practice: US airline rules require two pilots, EASA concluded that even one pilot during cruise cannot be shown to be as safe, uncrewed cargo flights are at the test stage, and pilot employment has grown with BLS projecting more. Confidence is high: these sources are independent regulators and government statistics that cover the occupation as a whole, and they all point the same way.",
+  "sources": [
+    {
+      "title": "BLS Occupational Outlook Handbook: Airline and Commercial Pilots (last modified August 27, 2026)",
+      "url": "https://www.bls.gov/ooh/transportation-and-material-moving/airline-and-commercial-pilots.htm"
+    },
+    {
+      "title": "BLS Employment Projections: SI exposure categories and 2025-35 employment projections, supplemental table (XLSX)",
+      "url": "https://www.bls.gov/emp/ind-occ-matrix/ai-exposure-categories.xlsx"
+    },
+    {
+      "title": "BLS Employment Projections: AI exposure categories (methodology and limitations, last modified November 30, 2026)",
+      "url": "https://www.bls.gov/emp/publications/ai-exposure-categories.htm"
+    },
+    {
+      "title": "BLS OEWS: 53-2011 Airline Pilots, Copilots, and Flight Engineers (May 2019)",
+      "url": "https://www.bls.gov/oes/2019/may/oes532011.htm"
+    },
+    {
+      "title": "BLS OEWS: 53-2011 Airline Pilots, Copilots, and Flight Engineers (May 2023)",
+      "url": "https://www.bls.gov/oes/2023/may/oes532011.htm"
+    },
+    {
+      "title": "BLS OEWS: 53-2012 Commercial Pilots (May 2019)",
+      "url": "https://www.bls.gov/oes/2019/may/oes532012.htm"
+    },
+    {
+      "title": "BLS OEWS: 53-2012 Commercial Pilots (May 2023)",
+      "url": "https://www.bls.gov/oes/2023/may/oes532012.htm"
+    },
+    {
+      "title": "BLS Public Data API: OEWS national employment, Airline Pilots, Copilots, and Flight Engineers 53-2011 (May 2025)",
+      "url": "https://api.bls.gov/publicAPI/v2/timeseries/data/OEUN000000000000053201101"
+    },
+    {
+      "title": "BLS Public Data API: OEWS national employment, Commercial Pilots 53-2012 (May 2025)",
+      "url": "https://api.bls.gov/publicAPI/v2/timeseries/data/OEUN000000000000053201201"
+    },
+    {
+      "title": "BLS: OEWS frequently asked questions (read December 9, 2026)",
+      "url": "https://www.bls.gov/oes/oes_ques.htm"
+    },
+    {
+      "title": "14 CFR 121.385: Composition of flight crew (Legal Information Institute, Cornell Law School)",
+      "url": "https://www.law.cornell.edu/cfr/text/14/121.385"
+    },
+    {
+      "title": "EASA: eMCO-SiPO Extended Minimum Crew Operations - Single Pilot Operations, Safety Risk Assessment Framework (research project, closed April 2025)",
+      "url": "https://www.easa.europa.eu/en/research-projects/extended-minimum-crew-operations-single-pilot-operations-safety-risk-assessment"
+    },
+    {
+      "title": "AVweb: Garmin Autoland Activation Was Crew Decision (Matt Ryan, December 23, 2025)",
+      "url": "https://avweb.com/aviation-news/garmin-autoland-activation-crew-decision"
+    },
+    {
+      "title": "Aviation Week: Reliable Robotics' Certification Plan Formally Approved By FAA (Ben Goldstein, July 20, 2023)",
+      "url": "https://aviationweek.com/aerospace/advanced-air-mobility/reliable-robotics-certification-plan-formally-approved-faa"
+    },
+    {
+      "title": "DroneXL: Reliable Robotics $160M round, partners and FAA certification (Haye Kesteloo, April 21, 2026)",
+      "url": "https://dronexl.co/2026/04/21/reliable-robotics-160m-nimble-partners-faa-certification/"
+    }
+  ],
+  "related": [
+    "truck-driver",
+    "taxi-and-ride-hail-driver"
+  ]
+}
