@@ -37,7 +37,7 @@ export function generateMetadata(): Metadata {
   const replaced = groups.replaced.length;
   return pageMetadata({
     title: "What jobs has AI already replaced?",
-    description: `${replaced === 0 ? "No job" : `${replaced} of the jobs`} postAGI tracks ${replaced > 1 ? "are" : "is"} rated fully replaced by AI. Rated partially replaced: ${groups.partial.length}. Evidence and sources for ${total} occupations.`,
+    description: `Jobs postAGI rates fully replaced by AI: ${replaced === 0 ? "none" : replaced}. Rated partially replaced: ${groups.partial.length}. Evidence and sources for ${total} occupations.`,
     path: "/what-jobs-has-ai-replaced",
     image: "/opengraph-image",
   });
