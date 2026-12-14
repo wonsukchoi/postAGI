@@ -1,0 +1,84 @@
+{
+  "slug": "medical-coder",
+  "title": "Medical coder",
+  "sector": "Health",
+  "status": "augmented",
+  "confidence": "medium",
+  "tasksAutomatedPct": null,
+  "yearReplaced": null,
+  "updatedAt": "2026-12-14",
+  "draft": false,
+  "summary": "Not now. BLS counts 200,700 medical records specialists, coders included, in 2025 and projects 8% growth by 2035. Software suggests codes and codes some routine charts; humans check it.",
+  "metaDescription": "Will AI replace medical coders? Not now: BLS projects 8% growth for medical records specialists to 2035. AI suggests codes; humans review and code hard cases.",
+  "aiTools": [
+    {
+      "name": "Fathom",
+      "description": "Autonomous medical coding software. On its own website the company calls itself the leader in autonomous medical coding, says it codes across 3K+ provider sites and 63M+ encounters, and features a customer, Your Health, reaching a 95.5% automation rate at 98.3% accuracy. These are company claims, not independent results, and the site gives no figures on what happened to the customer's coding staff.",
+      "url": "https://www.fathomhealth.com/"
+    }
+  ],
+  "tasks": [
+    {
+      "task": "Suggesting codes from clinical documentation for a coder to accept or edit (computer-assisted coding)",
+      "status": "augmented",
+      "tool": "Computer-assisted coding software",
+      "sourceUrl": "https://www.norc.org/content/dam/norc-org/pdf2023/AHIMA-Workforce-Survey-Report-Final-2023.pdf"
+    },
+    {
+      "task": "Coding routine charts with no human touch (autonomous coding), where an organization has adopted it",
+      "status": "partial",
+      "tool": "Autonomous coding software",
+      "sourceUrl": "https://www.norc.org/content/dam/norc-org/pdf2023/AHIMA-Workforce-Survey-Report-Final-2023.pdf"
+    },
+    {
+      "task": "Coding complex or unclear cases, such as inpatient stays",
+      "status": "not-yet",
+      "sourceUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12020521/"
+    },
+    {
+      "task": "Auditing, validating and correcting software-assigned codes",
+      "status": "not-yet",
+      "sourceUrl": "https://www.aapc.com/codes/coding-newsletters/my-tech-innovation-coding-alert/technology-innovation-in-healthcare-get-answers-to-5-burning-ai-questions-from-coding-industry-experts-180053-article"
+    }
+  ],
+  "evidence": "BLS does not count medical coders on their own. Its Occupational Outlook Handbook puts them inside medical records specialists, a wider group that also compiles, processes and maintains patient files, and the page gives no separate number for coders. For that whole group BLS counts 200,700 jobs in 2025 and projects 8% growth, or 15,600 jobs, by 2035, which it calls much faster than average, with about 14,000 openings a year (current edition, last modified November 30, 2026). It ties the growth to an aging population and more chronic conditions. It also says wider adoption of AI-powered solutions that make medical coding more efficient may affect demand for these workers. BLS does not say how large that effect could be. It still lists using classification systems to assign clinical codes as a duty. I found no source showing that the number of coders has fallen.\n\nThe best data on how coders use AI is a survey of 2,526 health information professionals that NORC ran for AHIMA, the professional body, in August 2023. Two-thirds (66%) reported understaffing in their organization within the last two years. 45% said their organization uses AI or machine learning for coding, documentation or other health information work. Among those, computer-assisted coding, which suggests codes for a human to accept, was by far the most common tool (83%), and autonomous coding was used by 19%. Users most often named improved productivity as a benefit (75% for computer-assisted coding, 67% for autonomous coding). Autonomous coding drew the most concern of any tool: 32% of its users reported increased errors and 42% reported increased oversight. The survey is from 2023, covers health information staff in general rather than coders alone, and does not measure jobs.\n\nIndependent tests of general-purpose chatbots are poor. In a Mount Sinai study in NEJM AI (April 2024) of more than 27,000 codes, GPT-4, the best of four models, reproduced the exact code from its description 33.9% of the time for ICD-10-CM and 49.8% for CPT. The press release notes that the task was artificial and that real-world performance could be worse. A study in Applied Clinical Informatics (April 2025) gave six models, including GPT-4 and Claude 3, 50 real inpatient notes; GPT-4, the best, agreed with a human coder 15.2% of the time, and the authors concluded that current models perform poorly. Both studies test general models with simple prompts, not the purpose-built coding products health systems buy, and neither measures those products.\n\nVendors claim much more. Fathom features a customer with a 95.5% automation rate (company claim). In trade press (TechTarget, August 2025), a Solventum executive estimated up to 90% automation of outpatient coding and 70% of inpatient coding within two years; that is a vendor forecast, not a measurement. The same article says complex or unclear cases are sent to a human coder, who reviews the AI's suggestions and sends feedback. At an AAPC conference panel reported in January 2026, AAPC's president of membership and content said she expects coders' roles to be augmented, with more validation and monitoring of the software's output.\n\nThat is why the status is augmented: software is in common use and mainly makes coders faster, and BLS projects growth, not decline. It is not partial, because no source shows demand for coders has fallen. Limits: no source separates coders from other medical records specialists, the AHIMA survey is from 2023, autonomous coding results come mostly from vendors, and I found no independent study of how many coding jobs autonomous coding has removed.",
+  "sources": [
+    {
+      "title": "BLS Occupational Outlook Handbook: Medical Records Specialists (current edition, last modified November 30, 2026)",
+      "url": "https://www.bls.gov/ooh/healthcare/medical-records-and-health-information-technicians.htm"
+    },
+    {
+      "title": "NORC and AHIMA: Health Information Workforce, Survey Results on Workforce Challenges and the Role of Emerging Technologies (October 2023)",
+      "url": "https://www.norc.org/content/dam/norc-org/pdf2023/AHIMA-Workforce-Survey-Report-Final-2023.pdf"
+    },
+    {
+      "title": "AHIMA: Health Information Workforce Shortages Persist as AI Shows Promise (November 1, 2023)",
+      "url": "https://www.ahima.org/news-publications/press-room-press-releases/2023-press-releases/health-information-workforce-shortages-persist-as-ai-shows-promise-ahima-survey-reveals"
+    },
+    {
+      "title": "Mount Sinai: Despite AI advancements, human oversight remains essential (April 22, 2024, on the NEJM AI study Large Language Models Are Poor Medical Coders)",
+      "url": "https://www.mountsinai.org/about/newsroom/2024/despite-ai-advancements-human-oversight-remains-essential"
+    },
+    {
+      "title": "Simmons et al., Applied Clinical Informatics: Extracting ICD Codes from Clinical Documentation Using Large Language Models (April 16, 2025)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12020521/"
+    },
+    {
+      "title": "TechTarget: From CAC to autonomous, AI heralds medical coding's future (August 14, 2025, trade press)",
+      "url": "https://www.techtarget.com/revcyclemanagement/feature/From-CAC-to-autonomous-AI-heralds-medical-codings-future"
+    },
+    {
+      "title": "AAPC Tech & Innovation in Healthcare: Get answers to 5 burning AI questions from coding industry experts (January 30, 2026)",
+      "url": "https://www.aapc.com/codes/coding-newsletters/my-tech-innovation-coding-alert/technology-innovation-in-healthcare-get-answers-to-5-burning-ai-questions-from-coding-industry-experts-180053-article"
+    },
+    {
+      "title": "Fathom: company website (company claims)",
+      "url": "https://www.fathomhealth.com/"
+    }
+  ],
+  "related": [
+    "medical-transcriptionist",
+    "data-entry-clerk",
+    "bookkeeper"
+  ]
+}
