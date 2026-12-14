@@ -47,4 +47,9 @@ describe("the page is reachable", () => {
     const src = fs.readFileSync(new URL("../src/app/what-jobs-has-ai-replaced/page.tsx", import.meta.url), "utf8");
     assert.doesNotMatch(src, /\d[\d,]*\s*(million|thousand|jobs lost)/i);
   });
+
+  it("links every whole-market study it quotes", () => {
+    const src = fs.readFileSync(new URL("../src/app/what-jobs-has-ai-replaced/page.tsx", import.meta.url), "utf8");
+    assert.equal(src.match(/^    finding:/gm)?.length, src.match(/^    url: "https:\/\//gm)?.length);
+  });
 });
