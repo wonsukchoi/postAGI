@@ -32,7 +32,7 @@ const STUDIES = [
 ];
 
 export function generateMetadata(): Metadata {
-  const groups = groupByStatus(getOccupations());
+  const groups = groupByStatus(getOccupations().filter((o) => !o.draft));
   const total = STATUSES.reduce((n, s) => n + groups[s].length, 0);
   const replaced = groups.replaced.length;
   return pageMetadata({
