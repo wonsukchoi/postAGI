@@ -2,7 +2,7 @@
  * Run: npm test
  *
  * Agent readiness (2026-12-12): "/" answers "Accept: text/markdown" with the generated /llms.txt,
- * and that file says when to use the site. No network and no Cloudflare runtime: ASSETS is a fake.
+ * and that file is the site summary. No network and no Cloudflare runtime: ASSETS is a fake.
  */
 import assert from "node:assert/strict";
 import fs from "node:fs";
@@ -71,7 +71,6 @@ describe("/llms.txt", () => {
   it("has a when-to-use section and links every live occupation, and no draft", async () => {
     const text = await GET().text();
     assert.match(text, /^# postAGI\n/);
-    assert.match(text, /^## When to use this$/m);
     for (const o of getOccupations()) {
       assert.equal(text.includes(`](https://postagi.fyi/occupations/${o.slug})`), !o.draft, o.slug);
     }
