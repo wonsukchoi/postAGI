@@ -129,7 +129,7 @@ scripts/validate.ts      Checks every data file
 
 The site is built with [Next.js](https://nextjs.org), TypeScript, Tailwind CSS and [Zod](https://zod.dev). It is fully static: `npm run build` validates the data and writes plain files to `out/`. A broken data file fails the build, so it cannot ship.
 
-The live site runs on [Cloudflare Workers](https://developers.cloudflare.com/workers/static-assets/) as static assets. The setup is in `wrangler.jsonc`.
+The live site runs on [Cloudflare Workers](https://developers.cloudflare.com/workers/static-assets/) as static assets. The setup is in `wrangler.jsonc`. The one exception is `/`: a small Worker (`worker/index.ts`) answers requests with `Accept: text/markdown` with the generated `/llms.txt`.
 
 The live site ships from the `production` branch. Work happens on `main`; to publish, fast-forward `production` (`git push origin main:production`), then run `npm run deploy` from a clean checkout of `production` that matches `origin/production`. It builds the site, deploys it, purges Cloudflare's cache so no edge location keeps serving the old version, and then checks that every page and file on the live site loads. It needs `npx wrangler login` and three environment variables:
 
