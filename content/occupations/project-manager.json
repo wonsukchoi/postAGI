@@ -1,0 +1,117 @@
+{
+  "slug": "project-manager",
+  "title": "Project manager",
+  "sector": "Administration",
+  "status": "augmented",
+  "confidence": "medium",
+  "tasksAutomatedPct": null,
+  "yearReplaced": null,
+  "updatedAt": "2026-12-14",
+  "draft": false,
+  "summary": "Not so far. BLS counts 1.09 million project management specialists in 2025, up each year, and projects 7% growth by 2035. AI helps with reporting and scheduling; people still run projects.",
+  "metaDescription": "Will AI replace project managers? Not so far: BLS counts 1.09 million in 2025 and projects 7% growth by 2035. AI speeds up reporting and scheduling.",
+  "aiTools": [
+    {
+      "name": "Microsoft Planner Project Manager agent",
+      "description": "An AI agent in Microsoft Planner that, according to Microsoft, executes tasks, generates status reports from a plan's current state and, in premium plans, generates tasks from a goal. Microsoft's own FAQ says it may not always be able to complete a task, and then gives instructions so you can finish it yourself. It needs a Microsoft Copilot license. These are vendor claims; Microsoft publishes no measured results or effect on project manager jobs.",
+      "url": "https://support.microsoft.com/office/frequently-asked-questions-about-project-manager-agent-ab2bc39a-edec-4d4d-8e86-2cc927870096"
+    }
+  ],
+  "tasks": [
+    {
+      "task": "Status reporting, dashboards and project documents (49% of UK project professionals in AI-using organisations say AI helped most here)",
+      "status": "augmented",
+      "tool": "AI features in project tools (APM survey, 1,000 UK respondents)",
+      "sourceUrl": "https://www.apm.org.uk/news/ai-use-in-project-management-nearly-doubles-in-just-two-years-apm-survey-finds/"
+    },
+    {
+      "task": "Task and schedule automation and resource allocation (50% each in the same APM survey)",
+      "status": "augmented",
+      "tool": "AI features in project tools (APM survey, 1,000 UK respondents)",
+      "sourceUrl": "https://www.apm.org.uk/news/ai-use-in-project-management-nearly-doubles-in-just-two-years-apm-survey-finds/"
+    },
+    {
+      "task": "Drafting a risk register and risk responses (GPT-4 more thorough than 16 experts in a blind review, but less practical and project-specific)",
+      "status": "augmented",
+      "tool": "ChatGPT (GPT-4)",
+      "sourceUrl": "https://acris.aalto.fi/ws/portalfiles/portal/143018190/10-1108_ECAM-08-2023-0819.pdf"
+    }
+  ],
+  "evidence": "This page covers project management specialists (BLS code 13-1082). OEWS defines them as workers who analyze and coordinate the schedule, timeline, procurement, staffing, and budget of a product or service on a per project basis, lead and guide the work of technical staff, and may serve as a point of contact for the client. The definition excludes Management Occupations (11-0000), Logisticians, Meeting, Convention, and Event Planners, and Production, Planning, and Expediting Clerks. So people titled project manager who are classed as managers, such as construction managers or computer and information systems managers, are counted elsewhere, and so are IT project managers: O*NET lists Information Technology Project Managers (15-1299.09) and shows employment data for them under Computer Occupations, All Other. The figures below therefore cover a large share of project managers, but not all of them.\n\nEmployment has grown in every recent count. The BLS Occupational Outlook Handbook (last modified August 27, 2026) puts the occupation at 1,094,300 jobs in 2025 and projects 7% growth to 2035 (73,200 more jobs), which it calls much faster than the average for all occupations, with about 76,500 openings a year and a May 2025 median wage of $102,320. Earlier editions of the same page gave 881,300 jobs in 2022, 973,600 in 2023 and 1,046,300 in 2024, each with projected growth of 6% or 7%; the editions use different projection bases, so the trend is approximate. The Job Outlook expects growth as organizations seek ways to maintain and improve productivity, and to manage the growing volume and complexity of IT projects. It does not mention artificial intelligence, automation or software. The largest employers are professional, scientific and technical services (28%) and construction (22%). BLS Occupational Employment and Wage Statistics (OEWS) survey estimates show the same direction: 743,860 jobs in May 2021, 843,910 in 2022, 947,630 in 2023 and 1,066,670 in 2025, about 13% above 2023 and 43% above 2021. I could not use May 2024, because that page address returned the OEWS home page. BLS says it does not encourage the use of OEWS data for time-series analysis, and OEWS leaves out the self-employed.\n\nAI is in wide use in the field, mostly for routine work. A survey of 1,000 UK project professionals by Censuswide for the Association for Project Management (APM), published September 9, 2025, found that 70% say their organisation uses AI, up from 36% in 2023. In organisations using it, the areas where AI helped most were task and schedule automation, resource allocation, and risk analysis and forecasting (50% each), reporting and dashboarding (49%) and stakeholder communications (43%). APM's chief executive said this isn't about replacing project managers, but about enabling them. This is a UK survey; I found no comparable recent survey of US project managers. PMI's report The Project Professional's GenAI Journey (2025) surveyed 2,000 project professionals in 12 countries and 18 sectors from July to September 2024, but using generative AI for at least some project work was a condition for taking part, so it shows how users use it, not how many project managers do. Among those users, the share applying it to more than half their projects rose from 20% to 37% in the three months between PMI's first two survey waves. The report presents AI as automating routine tasks and does not say it is replacing project managers.\n\nTests of AI doing the work show limits. In a peer-reviewed blind review (Nyqvist, Peltokorpi and Seppänen, Engineering, Construction and Architectural Management, 2024), GPT-4 and 16 risk management experts from Finnish construction companies answered questions about one simulated project; ChatGPT's risk plans scored significantly higher than the human average on comprehensiveness, but reviewers found its strategies lacked practicality and specificity, where the humans did better. It is a single simulated case in one industry. Microsoft Research's Working with AI study, built on Bing Copilot conversations from January to September 2024, gives project management specialists an AI applicability score of 0.18, against a median of 0.14 and a maximum of 0.49 across the 785 occupations in its published data (rank 278); Computer Occupations, All Other, where IT project managers sit, scores 0.30. Microsoft says its data do not indicate that certain jobs will be replaced by AI.\n\nForecast, not measurement: in March 2019 Gartner predicted that by 2030, 80 percent of the work of today's project management discipline will be eliminated as AI takes on traditional functions such as data collection, tracking and reporting. The same release expected project management office leaders to staff their teams with people who can manage the demands of AI, so it predicted changed work rather than no project managers. The forecast predates generative AI tools, and I found no Gartner update that measures progress toward it. Employment has grown since it was made.\n\nStatus: augmented, medium confidence. Independent BLS counts rose every year that generative AI spread, BLS projects strong growth without naming AI, and the surveys and studies show AI speeding up reporting, scheduling and risk drafting rather than doing the job end to end. Confidence is not higher because the BLS code leaves out IT project managers and those classed as managers, the best usage survey is from the UK, the PMI sample covers only AI users, and no source I read measures what share of project managers' tasks AI now does, so the automated share is left blank.",
+  "sources": [
+    {
+      "title": "BLS Occupational Outlook Handbook: Project Management Specialists (current edition, last modified August 27, 2026)",
+      "url": "https://www.bls.gov/ooh/business-and-financial/project-management-specialists.htm"
+    },
+    {
+      "title": "BLS Occupational Outlook Handbook: Project Management Specialists (archived June 2024 edition, 2022 base year)",
+      "url": "https://web.archive.org/web/20240613105554/https://www.bls.gov/OOH/business-and-financial/project-management-specialists.htm"
+    },
+    {
+      "title": "BLS Occupational Outlook Handbook: Project Management Specialists (archived June 2025 edition, 2023 base year)",
+      "url": "https://web.archive.org/web/20250602190214/https://www.bls.gov/ooh/business-and-financial/project-management-specialists.htm"
+    },
+    {
+      "title": "BLS Occupational Outlook Handbook: Project Management Specialists (archived June 2026 edition, 2024 base year)",
+      "url": "https://web.archive.org/web/20260606041643/https://www.bls.gov/ooh/business-and-financial/project-management-specialists.htm"
+    },
+    {
+      "title": "BLS OEWS: National employment for 13-1082 Project Management Specialists, May 2025 (Public Data API series OEUN000000000000013108201)",
+      "url": "https://api.bls.gov/publicAPI/v2/timeseries/data/OEUN000000000000013108201"
+    },
+    {
+      "title": "BLS OEWS: Occupational Employment and Wages, May 2023: 13-1082 Project Management Specialists (definition and exclusions)",
+      "url": "https://www.bls.gov/oes/2023/may/oes131082.htm"
+    },
+    {
+      "title": "BLS OEWS: Occupational Employment and Wages, May 2022: 13-1082 Project Management Specialists",
+      "url": "https://www.bls.gov/oes/2022/may/oes131082.htm"
+    },
+    {
+      "title": "BLS OEWS: Occupational Employment and Wages, May 2021: 13-1082 Project Management Specialists",
+      "url": "https://www.bls.gov/oes/2021/may/oes131082.htm"
+    },
+    {
+      "title": "BLS OEWS: Frequently asked questions (time-series use)",
+      "url": "https://www.bls.gov/oes/oes_ques.htm"
+    },
+    {
+      "title": "O*NET OnLine: Information Technology Project Managers (15-1299.09)",
+      "url": "https://www.onetonline.org/link/summary/15-1299.09"
+    },
+    {
+      "title": "APM: AI use in project management nearly doubles in just two years (September 9, 2025; Censuswide survey of 1,000 UK project professionals)",
+      "url": "https://www.apm.org.uk/news/ai-use-in-project-management-nearly-doubles-in-just-two-years-apm-survey-finds/"
+    },
+    {
+      "title": "PMI: The Project Professional's GenAI Journey: From Quick Wins to Leading the Transformation (2025; survey July to September 2024)",
+      "url": "https://www.pmi.org/-/media/pmi/documents/public/pdf/learning/thought-leadership/pmi-genai-journey-report.pdf"
+    },
+    {
+      "title": "Nyqvist, Peltokorpi and Seppänen: Can ChatGPT exceed humans in construction project risk management? (Engineering, Construction and Architectural Management, 2024, open access)",
+      "url": "https://acris.aalto.fi/ws/portalfiles/portal/143018190/10-1108_ECAM-08-2023-0819.pdf"
+    },
+    {
+      "title": "Microsoft Research: Working with AI, AI applicability scores by occupation (published data, v1.1)",
+      "url": "https://github.com/microsoft/working-with-ai"
+    },
+    {
+      "title": "Microsoft Research blog: Applicability vs. job displacement (August 21, 2025)",
+      "url": "https://www.microsoft.com/en-us/research/blog/applicability-vs-job-displacement-further-notes-on-our-recent-research-on-ai-and-occupations/"
+    },
+    {
+      "title": "Gartner press release: 80 Percent of Today's Project Management Tasks Will Be Eliminated by 2030 (March 20, 2019, forecast; archived copy)",
+      "url": "https://web.archive.org/web/20250104174008/https://www.gartner.com/en/newsroom/press-releases/2019-03-20-gartner-says-80-percent-of-today-s-project-management"
+    },
+    {
+      "title": "Microsoft Support: Frequently asked questions about Project Manager agent (vendor documentation)",
+      "url": "https://support.microsoft.com/office/frequently-asked-questions-about-project-manager-agent-ab2bc39a-edec-4d4d-8e86-2cc927870096"
+    }
+  ],
+  "related": [
+    "hr-specialist",
+    "architect",
+    "software-engineer",
+    "data-analyst"
+  ]
+}
