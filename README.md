@@ -52,7 +52,7 @@ A separate **confidence** level (`low`, `medium`, `high`) says how well the sour
 
 ## Run it locally
 
-You need Node.js 20.9 or newer. CI runs on Node 22.
+You need Node.js 20.9 or newer. CI runs on Node 24.
 
 ```bash
 npm install
