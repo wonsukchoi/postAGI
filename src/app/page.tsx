@@ -52,7 +52,12 @@ export default function Home() {
         Short answer:{" "}
         <Link href="/what-jobs-has-ai-replaced" className="underline">
           what jobs has AI already replaced?
+        </Link>{" "}
+        Or see{" "}
+        <Link href="/jobs-ai-cant-replace" className="underline">
+          which jobs AI can&apos;t replace
         </Link>
+        .
       </p>
 
       <dl className="mt-8 grid grid-cols-3 gap-6">

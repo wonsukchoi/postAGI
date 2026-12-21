@@ -26,6 +26,7 @@ export function llmsTxt(): string {
     "",
     `- [All occupations](${SITE_URL}/occupations)`,
     `- [What jobs has AI already replaced?](${SITE_URL}/what-jobs-has-ai-replaced)`,
+    `- [Which jobs can't AI replace?](${SITE_URL}/jobs-ai-cant-replace)`,
     `- [Methodology](${SITE_URL}/methodology): what each status and confidence level means`,
     "",
   ];

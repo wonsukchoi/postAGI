@@ -147,6 +147,9 @@ export default function WhatJobsHasAiReplacedPage() {
         </section>
       ))}
 
+      <Link href="/jobs-ai-cant-replace" className="text-sm text-neutral-600 hover:text-neutral-900">
+        Which jobs can&apos;t AI replace? →
+      </Link>
       <Link href="/occupations" className="text-sm text-neutral-600 hover:text-neutral-900">
         All occupations →
       </Link>
