@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { Fragment } from "react";
 import { getOccupations, groupByStatus } from "@/lib/occupations";
 import { CONFIDENCE_LABEL, STATUS_DEFINITION, STATUS_LABEL } from "@/lib/schema";
 import { JsonLd } from "@/components/JsonLd";
@@ -40,7 +39,7 @@ export default function JobsAiCantReplacePage() {
         <h1 className="text-[28px] font-semibold">{TITLE}</h1>
         <p className="text-[17px] leading-normal text-neutral-800">
           No one can promise that AI will never do a job. What can be checked is what has happened so far: postAGI rates{" "}
-          {notYet.length} occupations {STATUS_LABEL["not-yet"]}, which means: {STATUS_DEFINITION["not-yet"]} It is not a
+          {notYet.length} occupations as &ldquo;{STATUS_LABEL["not-yet"]}&rdquo;, which means: {STATUS_DEFINITION["not-yet"]} It is not a
           forecast, and it covers only the occupations postAGI tracks.
         </p>
         <p className="text-[13px] text-neutral-600">Ratings last updated {updated}</p>
@@ -67,17 +66,17 @@ export default function JobsAiCantReplacePage() {
       <section className="flex flex-col gap-3">
         <h2 className="text-base font-semibold">What about jobs that already use AI?</h2>
         <p className="text-[15px] leading-relaxed text-neutral-800">
-          {STATUS_LABEL.augmented} means: {STATUS_DEFINITION.augmented} Jobs with that rating:{" "}
-          {groups.augmented.map((o, i) => (
-            <Fragment key={o.slug}>
-              {i > 0 && ", "}
-              <Link href={`/occupations/${o.slug}`} className="underline">
+          {STATUS_LABEL.augmented} means: {STATUS_DEFINITION.augmented} Jobs with that rating:
+        </p>
+        <ul className="flex flex-wrap gap-x-5 gap-y-2">
+          {groups.augmented.map((o) => (
+            <li key={o.slug}>
+              <Link href={`/occupations/${o.slug}`} className="text-[15px] underline">
                 {o.title}
               </Link>
-            </Fragment>
+            </li>
           ))}
-          .
-        </p>
+        </ul>
       </section>
 
       <section className="flex flex-col gap-3">
