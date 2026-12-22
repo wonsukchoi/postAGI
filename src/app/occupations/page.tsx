@@ -32,7 +32,10 @@ export default function OccupationsPage() {
         <Link href="/what-jobs-has-ai-replaced" className="underline">
           What jobs has AI already replaced?
         </Link>{" "}
-        The count per level, with every occupation on it.
+        The count per level, with every occupation on it.{" "}
+        <Link href="/jobs-ai-cant-replace" className="underline">
+          Which jobs can&apos;t AI replace?
+        </Link>
       </p>
     </main>
   );
