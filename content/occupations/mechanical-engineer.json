@@ -1,0 +1,51 @@
+{
+  "slug": "mechanical-engineer",
+  "title": "Mechanical engineer",
+  "sector": "Engineering",
+  "status": "not-yet",
+  "confidence": "low",
+  "tasksAutomatedPct": null,
+  "yearReplaced": null,
+  "updatedAt": "2026-12-21",
+  "draft": false,
+  "summary": "BLS counts 298,500 US mechanical engineer jobs in 2025 and projects 11% growth to 2035. I found no source showing AI doing the job's core work in everyday practice.",
+  "metaDescription": "Will AI replace mechanical engineers? BLS projects 11% job growth from 2025 to 2035. Design software can generate variants; engineers still do the job.",
+  "aiTools": [],
+  "tasks": [
+    {
+      "task": "Researching, designing, testing and maintaining mechanical products and systems",
+      "status": "not-yet",
+      "sourceUrl": "https://www.onetonline.org/link/summary/17-2141.00"
+    },
+    {
+      "task": "Investigating equipment failures and recommending fixes",
+      "status": "not-yet",
+      "sourceUrl": "https://www.onetonline.org/link/summary/17-2141.00"
+    },
+    {
+      "task": "Conferring with other staff to put procedures in place and solve malfunctions",
+      "status": "not-yet",
+      "sourceUrl": "https://www.onetonline.org/link/summary/17-2141.00"
+    }
+  ],
+  "evidence": "Short answer: not so far. BLS expects mechanical engineer jobs to grow much faster than average, and I found no source showing AI doing the core of the job.\n\nThe Occupational Outlook Handbook (last modified August 27, 2026) says mechanical engineers held about 298,500 jobs in 2025 and projects 11% growth from 2025 to 2035, against 3% for all occupations. That is 33,500 more jobs, with about 17,800 openings a year, many to replace people who leave. Median pay in May 2025 was $104,110. BLS expects employment to increase \"as automation and innovation create demand for these workers to design, develop, test, and maintain a variety of products and systems\".\n\nComputers already carry much of the work. BLS writes that computer technology helps mechanical engineers create and analyze designs, run simulations and generate specifications for parts. O*NET lists duties that go further than the screen, such as overseeing installation, operation, maintenance and repair of equipment, and investigating failures.\n\nDesign software vendors sell automation of part of the design loop. nTop says it \"generates and validates mission-ready geometry automatically, freeing engineers for the decisions that matter\". This is a vendor claim about design automation, not evidence of AI doing the job, so it is not listed as an AI tool. I found no independent measure of how many engineers use such tools or how much time they save.\n\nLimits: this page rests on two government sources and one vendor website. I did not find a study of AI's effect on mechanical engineering employment or job postings, and the BLS page read does not discuss AI by name. A growth projection is a forecast, not a measure of what AI does today.\n\nThe status is not yet: nothing above shows AI doing the core work in everyday practice. Augmented is arguable, since design software automates variant generation, but I found no evidence that AI use is common. Confidence is low because the evidence on AI itself is thin.",
+  "sources": [
+    {
+      "title": "BLS Occupational Outlook Handbook: Mechanical Engineers (last modified August 27, 2026)",
+      "url": "https://www.bls.gov/ooh/architecture-and-engineering/mechanical-engineers.htm"
+    },
+    {
+      "title": "O*NET OnLine: 17-2141.00 Mechanical Engineers",
+      "url": "https://www.onetonline.org/link/summary/17-2141.00"
+    },
+    {
+      "title": "nTop (vendor website)",
+      "url": "https://www.ntop.com/"
+    }
+  ],
+  "related": [
+    "architect",
+    "electrician",
+    "software-engineer"
+  ]
+}
