@@ -175,25 +175,38 @@ export default async function OccupationPage(
       </Section>
 
       <Section id="tasks" title="Task breakdown">
+        {/* On phones the four columns ran off the screen and hid the tool and source,
+            so each task is stacked there. The roles keep the table semantics that
+            `display: flex` would drop. */}
         <div className="overflow-x-auto rounded-xl border border-neutral-200">
-          <table className="w-full min-w-[420px] border-collapse text-sm">
-            <thead>
-              <tr className="text-left text-neutral-600">
-                <th className="border-b border-neutral-200 px-4 py-3 font-medium">Task</th>
-                <th className="border-b border-neutral-200 px-4 py-3 font-medium">Status</th>
-                <th className="border-b border-neutral-200 px-4 py-3 font-medium">Tool</th>
-                <th className="border-b border-neutral-200 px-4 py-3 font-medium">Source</th>
+          <table role="table" className="w-full border-collapse text-sm max-sm:block sm:min-w-[420px]">
+            <thead role="rowgroup" className="max-sm:sr-only">
+              <tr role="row" className="text-left text-neutral-600">
+                <th role="columnheader" className="border-b border-neutral-200 px-4 py-3 font-medium">Task</th>
+                <th role="columnheader" className="border-b border-neutral-200 px-4 py-3 font-medium">Status</th>
+                <th role="columnheader" className="border-b border-neutral-200 px-4 py-3 font-medium">Tool</th>
+                <th role="columnheader" className="border-b border-neutral-200 px-4 py-3 font-medium">Source</th>
               </tr>
             </thead>
-            <tbody>
+            <tbody role="rowgroup" className="max-sm:block">
               {occ.tasks.map((t) => (
-                <tr key={t.task}>
-                  <td className="border-b border-neutral-100 px-4 py-3">{t.task}</td>
-                  <td className="border-b border-neutral-100 px-4 py-3">
+                <tr
+                  key={t.task}
+                  role="row"
+                  className="max-sm:flex max-sm:flex-col max-sm:items-start max-sm:gap-2 max-sm:border-b max-sm:border-neutral-100 max-sm:p-4 max-sm:last:border-b-0"
+                >
+                  <td role="cell" className="border-neutral-100 sm:border-b sm:px-4 sm:py-3">
+                    {t.task}
+                  </td>
+                  <td role="cell" className="border-neutral-100 sm:border-b sm:px-4 sm:py-3">
                     <StatusBadge status={t.status} />
                   </td>
-                  <td className="border-b border-neutral-100 px-4 py-3">{t.tool ?? "-"}</td>
-                  <td className="border-b border-neutral-100 px-4 py-3">
+                  <td role="cell" className={`border-neutral-100 sm:border-b sm:px-4 sm:py-3 ${t.tool ? "" : "max-sm:hidden"}`}>
+                    <span aria-hidden="true" className="text-neutral-600 sm:hidden">Tool: </span>
+                    {t.tool ?? "-"}
+                  </td>
+                  <td role="cell" className={`border-neutral-100 sm:border-b sm:px-4 sm:py-3 ${t.sourceUrl ? "" : "max-sm:hidden"}`}>
+                    <span aria-hidden="true" className="text-neutral-600 sm:hidden">Source: </span>
                     {t.sourceUrl ? (
                       <a href={t.sourceUrl} className="underline">
                         {taskSourceName(occ, t.sourceUrl)}
