@@ -7,7 +7,7 @@ export function Footer() {
   return (
     <footer className="flex flex-wrap items-center justify-between gap-4 px-6 py-6 text-sm text-neutral-600 sm:px-10">
       <span>
-        © 2026 {SITE_NAME}
+        © {new Date().getFullYear()} {SITE_NAME}
       </span>
       <span className="flex flex-wrap gap-x-6">
         <Link href="/methodology" className={linkClass}>
